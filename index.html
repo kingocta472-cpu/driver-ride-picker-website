@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#050816">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self' https:; img-src 'self' https: data:; style-src 'self' 'unsafe-inline' https:; script-src 'self' 'unsafe-inline';">
 <meta http-equiv="X-Content-Type-Options" content="nosniff">
-<title>Driver Ride Picker v1.19.20 | Assistive Technology</title>
+<title>Driver Ride Picker v1.20.22 | Assistive Technology</title>
 <meta name="description" content="Driver Ride Picker — Assistive ride filters for disabled drivers, plans, setup video and five-language guide.">
 <style>
 :root{--bg:#160604;--panel:#2b100b;--line:#6f2b1b;--text:#fff6ed;--muted:#e7b6a4;--green:#ff4b00;--blue:#ffd166}
@@ -172,6 +172,68 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offse
 .version-card:nth-child(4) { animation-delay: 2.4s; }
 .version-card:nth-child(5) { animation-delay: 3.2s; }
 
+/* v1.20.22 - Golden/Magenta Release */
+.latest-release-card-v12022 {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    border: 3px solid transparent !important;
+    border-radius: 22px !important;
+    background: linear-gradient(135deg, #1a0033 0%, #4a0e4e 30%, #d81b60 70%, #ffd700 100%) padding-box,
+                linear-gradient(115deg, #ffd700, #ff8c00, #ffd700, #ff0080) border-box !important;
+    box-shadow: 0 0 25px rgba(255, 215, 0, 0.6), 0 0 45px rgba(255, 0, 128, 0.4), 0 12px 30px rgba(0,0,0,0.6) !important;
+    padding: 28px !important;
+    margin-bottom: 30px;
+}
+.latest-release-card-v12022 .latest-release-tag {
+    display: block;
+    width: 100%;
+    text-align: center;
+    white-space: normal;
+    background: linear-gradient(90deg, #ffd700, #ff0080, #ffd700) !important;
+    color: #0a001a !important;
+    border: 2px solid #fff;
+    border-radius: 999px;
+    padding: 11px 14px;
+    font-weight: 950;
+    letter-spacing: .4px;
+    font-size: 16px;
+    text-transform: uppercase;
+}
+.latest-release-card-v12022 h3 {
+    color: #fff !important;
+    font-size: clamp(24px, 3.2vw, 32px) !important;
+    text-shadow: 0 2px 12px rgba(0,0,0,.6);
+    margin: 15px 0 10px;
+}
+.latest-release-card-v12022 p {
+    color: #fff !important;
+    font-size: 16px !important;
+    line-height: 1.75 !important;
+    text-shadow: 0 1px 5px rgba(0,0,0,.4);
+    background: rgba(0, 0, 0, 0.3);
+    padding: 15px;
+    border-radius: 12px;
+    border-left: 4px solid #ffd700;
+}
+.latest-release-card-v12022 .latest-release-btn {
+    width: 100% !important;
+    min-height: 60px;
+    margin-top: 15px !important;
+    border: 2px solid #fff !important;
+    border-radius: 14px !important;
+    background: linear-gradient(90deg, #ffd700 0%, #ff0080 100%) !important;
+    color: #0a001a !important;
+    font-size: 18px !important;
+    font-weight: 950 !important;
+    box-shadow: 0 0 20px rgba(255,215,0,.5), 0 5px 16px rgba(0,0,0,.4);
+    transition: transform .18s ease, filter .18s ease;
+}
+.latest-release-card-v12022 .latest-release-btn:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.1) saturate(1.2);
+}
+
 /* v1.19.20 - Rainbow */
 .latest-release-card-v10{position:relative;isolation:isolate;overflow:hidden;border:3px solid transparent!important;border-radius:22px!important;background:linear-gradient(135deg,#1a0033 0%,#5b0a91 22%,#c4007a 48%,#ff5500 72%,#ffd000 100%) padding-box,linear-gradient(115deg,#ff00ff,#00ffff,#00ff88,#ffff00,#ff6600,#ff0066,#ff00ff) border-box!important;box-shadow:0 0 22px rgba(255,0,255,.5),0 0 42px rgba(0,255,255,.35),0 12px 30px rgba(0,0,0,.55)!important;padding:28px!important}
 .latest-release-card-v10::before{content:"";position:absolute;inset:-45% -20%;z-index:-1;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.22) 45%,transparent 60%);transform:rotate(-12deg);pointer-events:none}
@@ -245,14 +307,14 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offse
 <div class="wrap hero">
   <div class="heroGrid">
     <div>
-      <span class="badge" data-k="version">● ಆವೃತ್ತಿ 1.19.20</span>
+      <span class="badge" data-k="version">● ಆವೃತ್ತಿ 1.20.22</span>
       <h1 data-k="title">ಇನ್ನಷ್ಟು ಬುದ್ಧಿವಂತಿಕೆಯಿಂದ ರೈಡ್ ಆಯ್ಕೆಮಾಡಿ.</h1>
       <div class="heroLogo"><img src="https://i.ibb.co/23wYg7YM/file-0000000085b08211ae79c66db3f79e9d.png" alt="Driver Ride Picker logo" referrerpolicy="no-referrer"></div>
       <p data-k="intro">ಆಟೋ, ಕಾರು ಮತ್ತು ಬೈಕ್ ಚಾಲಕರಿಗಾಗಿ ಸಹಾಯಕ ರೈಡ್ ಆಯ್ಕೆ ಸಾಧನ (ವಿಶೇಷವಾಗಿ ಕೈ/ಬೆರಳಿನ ಶಸ್ತ್ರಚಿಕಿತ್ಸೆ ಅಥವಾ ದೈಹಿಕ ಮಿತಿಗಳಿರುವವರಿಗೆ).</p>
       <span class="pill" data-k="pill1">🚗 ಆಟೋ • ಕಾರು • ಬೈಕ್</span>
       <span class="pill" data-k="pill2">🌐 5 ಭಾಷೆಗಳು</span>
       <span class="pill" data-k="pill3">🎁 48 ಗಂಟೆ ಉಚಿತ ಟ್ರಯಲ್</span>
-      <p class="note" data-k="downloadNote">APK ಸುರಕ್ಷಿತವಾಗಿ ವಿತರಿಸಲಾಗುತ್ತದೆ. ಹೊಸ v1.19.20 ಆವೃತ್ತಿಯನ್ನು ನೇರವಾಗಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ.</p>
+      <p class="note" data-k="downloadNote">APK ಸುರಕ್ಷಿತವಾಗಿ ವಿತರಿಸಲಾಗುತ್ತದೆ. ಹೊಸ v1.20.22 ಆವೃತ್ತಿಯನ್ನು ನೇರವಾಗಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ.</p>
     </div>
     <aside class="card logoCard">
       <img src="https://i.ibb.co/23wYg7YM/file-0000000085b08211ae79c66db3f79e9d.png" alt="App logo" referrerpolicy="no-referrer">
@@ -277,7 +339,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offse
     </div>
     <div class="card nvCard">
       <p class="nvStrategy" style="font-size:20px;text-align:center;margin-bottom:25px;background:#4b1608;border-color:#ff4b00;">
-        <span data-k="vTestTitle">ಹೊಸ / ಹೆಚ್ಚು RAM ಫೋನ್‌ಗಳು: ಮೊದಲು v1.19.20 ಪ್ರಯತ್ನಿಸಿ. ಹಳೆಯ / ಕಡಿಮೆ RAM ಫೋನ್‌ಗಳು: ಮೊದಲು v1.19.10 ಪ್ರಯತ್ನಿಸಿ. ಅಗತ್ಯವಿದ್ದರೆ ಇತರ ಆವೃತ್ತಿಗಳನ್ನು ಪರೀಕ್ಷಿಸಿ.</span>
+        <span data-k="vTestTitle">ಹೊಸ / ಹೆಚ್ಚು RAM ಫೋನ್‌ಗಳು: ಮೊದಲು v1.20.22 ಪ್ರಯತ್ನಿಸಿ. ಹಳೆಯ / ಕಡಿಮೆ RAM ಫೋನ್‌ಗಳು: ಮೊದಲು v1.19.10 ಪ್ರಯತ್ನಿಸಿ. ಅಗತ್ಯವಿದ್ದರೆ ಇತರ ಆವೃತ್ತಿಗಳನ್ನು ಪರೀಕ್ಷಿಸಿ.</span>
       </p>
       <div class="callout" style="margin-bottom:25px;border-left:4px solid #ff4b00;background:#2b100b;">
         <p style="margin:0;color:#fff;font-size:16px;line-height:1.6;" data-k="vSwitchWarning"><b>⚠️ ಮುಖ್ಯ:</b> ನಿಮ್ಮ ಫೋನ್‌ನಲ್ಲಿ ಈಗಾಗಲೇ ಒಂದು ಆವೃತ್ತಿ ಇನ್‌ಸ್ಟಾಲ್ ಆಗಿದ್ದು, ಇನ್ನೊಂದನ್ನು ಪರೀಕ್ಷಿಸಲು ಬಯಸಿದರೆ — ಮೊದಲು ಫೋನ್‌ನಲ್ಲಿರುವ ಆವೃತ್ತಿಯನ್ನು ಅನ್‌ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ, ನಂತರ ಫೈಲ್ ಮ್ಯಾನೇಜರ್ → Downloads ನಲ್ಲಿರುವ APK ಫೈಲ್ ಅನ್ನು ಡಿಲೀಟ್ ಮಾಡಿ. ಅದರ ನಂತರವೇ ಹೊಸ ಆವೃತ್ತಿಯನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ.</p>
@@ -285,7 +347,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offse
 
       <div class="detailedVersionsGuide" data-k="vDetailedGuide">
         <b>📌 ಯಾವ ಆವೃತ್ತಿಯನ್ನು ಮೊದಲು ಪ್ರಯತ್ನಿಸಬೇಕು?</b><br>
-        ಹೊಸ / ಹೆಚ್ಚು RAM ಫೋನ್‌ಗಳಲ್ಲಿ ಮೊದಲು <b>v1.19.20</b> ಪ್ರಯತ್ನಿಸಿ — ಬಳಕೆದಾರರಿಂದ ಉತ್ತಮ ಪ್ರತಿಕ್ರಿಯೆ ಬಂದಿದೆ, ಈ ಆವೃತ್ತಿ ಶಕ್ತಿಶಾಲಿಯಾಗಿದೆ ಮತ್ತು ಕಿಮೀ ಫಿಲ್ಟರ್ ಸರಿಯಾಗಿ ಕೆಲಸ ಮಾಡುತ್ತದೆ. ಹಳೆಯ / ಕಡಿಮೆ RAM ಫೋನ್‌ಗಳಲ್ಲಿ ಮೊದಲು v1.19.10 ಪ್ರಯತ್ನಿಸಿ. ಸರಿಯಾಗಿ ಕೆಲಸ ಮಾಡದಿದ್ದರೆ v1.19.6, v1.19.8 ಮತ್ತು v1.18.0 ಅನ್ನು ಒಂದೊಂದಾಗಿ ಪರೀಕ್ಷಿಸಿ. ಫಲಿತಾಂಶಗಳು ಫೋನ್ ಮಾದರಿಯನ್ನು ಅವಲಂಬಿಸಿರುತ್ತವೆ; ಎಲ್ಲ ಫೋನ್‌ಗಳಿಗೂ ಗ್ಯಾರಂಟಿ ಇಲ್ಲ.<br><br>
+        ಹೊಸ / ಹೆಚ್ಚು RAM ಫೋನ್‌ಗಳಲ್ಲಿ ಮೊದಲು <b>v1.20.22</b> ಪ್ರಯತ್ನಿಸಿ — ಇದು ಹೊಸ ಅಪ್ಡೇಟ್ ಆಗಿದ್ದು, ನಿಮ್ಮ ಫೋನ್‌ನ ಸಾಮರ್ಥ್ಯಕ್ಕೆ ಅನುಗುಣವಾಗಿ ವೇಗವನ್ನು ಸರಿಹೊಂದಿಸುತ್ತದೆ. ಹಳೆಯ / ಕಡಿಮೆ RAM ಫೋನ್‌ಗಳಲ್ಲಿ ಮೊದಲು v1.19.10 ಪ್ರಯತ್ನಿಸಿ. ಸರಿಯಾಗಿ ಕೆಲಸ ಮಾಡದಿದ್ದರೆ v1.19.20, v1.19.6, v1.19.8 ಮತ್ತು v1.18.0 ಅನ್ನು ಒಂದೊಂದಾಗಿ ಪರೀಕ್ಷಿಸಿ. ಫಲಿತಾಂಶಗಳು ಫೋನ್ ಮಾದರಿಯನ್ನು ಅವಲಂಬಿಸಿರುತ್ತವೆ; ಎಲ್ಲ ಫೋನ್‌ಗಳಿಗೂ ಗ್ಯಾರಂಟಿ ಇಲ್ಲ.<br><br>
         <b>⚠️ ಆವೃತ್ತಿ ಬದಲಾಯಿಸುವುದು ಹೇಗೆ:</b><br>
         ಒಂದು ಆವೃತ್ತಿ ಇದ್ದು ಇನ್ನೊಂದನ್ನು ಪ್ರಯತ್ನಿಸಲು ಬಯಸಿದರೆ — ಮೊದಲು ಇರುವದನ್ನು ಅನ್‌ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ, ನಂತರ ಫೈಲ್ ಮ್ಯಾನೇಜರ್ → Downloads ನಲ್ಲಿ ಅದೇ APK ಫೈಲ್ ಅನ್ನು ಡಿಲೀಟ್ ಮಾಡಿ. ಅದರ ನಂತರವೇ ಮುಂದಿನ ಆವೃತ್ತಿಯನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ.<br><br>
         <b>🔒 Google Play Protect:</b> Google Play Protect ಅನ್ನು ಆಫ್ ಮಾಡಬೇಡಿ — "Pause" ಮಾಡಿ. ಸೆಟಪ್ ಮುಗಿದ ನಂತರ ಅದನ್ನು ಮತ್ತೆ "ON" ಮಾಡಿ.
@@ -302,9 +364,17 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offse
         </a>
       </div>
 
+      <!-- ★ NEW v1.20.22 TOP CARD -->
+      <div class="latest-release-card-v12022">
+        <span class="latest-release-tag" data-k="v22Tag">📅 December 1, 2026</span>
+        <h3 data-k="v22Title">Driver Ride Picker v1.20.22</h3>
+        <p data-k="v22Desc">This auto-adjusts from 2ms to 50ms based on your phone's capacity. During this process, initially 3 to 5 rides might be missed. Once the correct speed for your phone's capacity is detected, the chances of missing rides will become very low. Where there is less crowd, you can use Strategy 1. The best is Strategy 2, use it. Where there is heavy crowd, use Strategy 3.</p>
+        <a class="latest-release-btn" href="https://github.com/kingocta472-cpu/driver-backend/releases/download/v1.20.22/app-release.apk" target="_blank" rel="noopener noreferrer" data-k="v22Btn">⬇ Download v1.20.22</a>
+      </div>
+
       <div class="version-grid">
 
-        <!-- ★ NEW v1.19.20 -->
+        <!-- v1.19.20 - Rainbow -->
         <div class="card version-card latest-release-card-v10">
           <span class="tag latest-release-tag" data-k="v20Tag">⭐ ಹೊಸ ಸುಧಾರಿತ ಆವೃತ್ತಿ • ಬಳಕೆದಾರರಿಂದ ಉತ್ತಮ ಪ್ರತಿಕ್ರಿಯೆ</span>
           <h3 data-k="v20Title">Driver Ride Picker v1.19.20</h3>
@@ -617,9 +687,9 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offse
   <div class="wrap band">
     <div>
       <span class="eyebrow" data-k="ready">ಪ್ರಾರಂಭಿಸಲು ಸಿದ್ಧವೇ?</span>
-      <h2 data-k="readyTitle">Driver Ride Picker v1.19.20 ಪಡೆಯಿರಿ</h2>
-      <p class="muted" data-k="readyDesc">ಹೊಸ v1.19.20 APK ಅನ್ನು ನೇರವಾಗಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ.</p>
-      <a class="btn primary" href="https://github.com/kingocta472-cpu/driver-backend/releases/download/v1.19.20/app-release.apk" target="_blank" rel="noopener noreferrer" data-k="v20Btn2">⬇ v1.19.20 ಡೌನ್‌ಲೋಡ್</a>
+      <h2 data-k="readyTitle">Driver Ride Picker v1.20.22 ಪಡೆಯಿರಿ</h2>
+      <p class="muted" data-k="readyDesc">ಹೊಸ v1.20.22 APK ಅನ್ನು ನೇರವಾಗಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ.</p>
+      <a class="btn primary" href="https://github.com/kingocta472-cpu/driver-backend/releases/download/v1.20.22/app-release.apk" target="_blank" rel="noopener noreferrer" data-k="v22Btn2">⬇ v1.20.22 ಡೌನ್‌ಲೋಡ್</a>
     </div>
     <div>
       <a class="btn secondary" href="https://whatsapp.com/channel/0029VbE9wFnGU3BDB4prn336" target="_blank" rel="noopener noreferrer" data-k="whatsapp">WhatsApp ಚಾನೆಲ್</a>
@@ -637,8 +707,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offse
     <details><summary data-k="q1">ಯೋಜನೆಗಳು ಅನ್‌ಲಿಮಿಟೆಡ್ ಆಗಿವೆಯೇ?</summary><p data-k="a1">ವಿವರಣೆಯ ಪ್ರಕಾರ ಖರೀದಿಸಿದ ಅವಧಿಯಲ್ಲಿ ಅನ್‌ಲಿಮಿಟೆಡ್. ಆಪ್/ಸಹಾಯ ಚಾನೆಲ್‌ನಲ್ಲಿ ಪ್ರಸ್ತುತ ನಿಯಮ ದೃಢಪಡಿಸಿ.</p></details>
     <details><summary data-k="q2">ಪ್ಲಾನ್ ಯಾವಾಗ ಮುಗಿಯುತ್ತದೆ?</summary><p data-k="a2">ಖರೀದಿಸಿದ ಸಮಯ ಮುಗಿದ ತಕ್ಷಣ ಪ್ಲಾನ್ ಮುಗಿಯುತ್ತದೆ. ನಂತರ ರೀಚಾರ್ಜ್ ಮಾಡಬೇಕು.</p></details>
     <details><summary data-k="q3">ಎಲ್ಲಾ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್‌ಗಳಲ್ಲಿ ಖಚಿತವಾಗಿ ಕೆಲಸ ಮಾಡುತ್ತದೆಯೇ?</summary><p data-k="a3">ಖಚಿತವಲ್ಲ. ಫೋನ್, ಅನುಮತಿ, ಆಪ್ ಆವೃತ್ತಿ ಮತ್ತು ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ನಿಯಮಗಳು ಬದಲಾಗುತ್ತವೆ. ಅನುಮತಿಸಲಾದ ವೈಶಿಷ್ಟ್ಯಗಳನ್ನೇ ಬಳಸಿ.</p></details>
-    <details><summary data-k="q4">APK ಮತ್ತು ಸಹಾಯ ಎಲ್ಲಿ ಸಿಗುತ್ತದೆ?</summary><p data-k="a4">ಮೇಲಿನ v1.19.20 ಡೌನ್‌ಲೋಡ್ ಬಟನ್ ಬಳಸಿ. ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡುವ ಮೊದಲು v1.19.20 ಎಂದು ಪರಿಶೀಲಿಸಿ.</p></details>
-    <details><summary data-k="q5">ನನ್ನ ಫೋನ್ ಹೊಸದು ಮತ್ತು RAM ಹೆಚ್ಚಿದೆ — ಯಾವ ಆವೃತ್ತಿ?</summary><p data-k="a5">ಹೊಸ ಮತ್ತು ಹೆಚ್ಚು RAM ಇರುವ ಫೋನ್‌ಗಳಿಗೆ v1.19.20 ಅತ್ಯುತ್ತಮ. ಬಳಕೆದಾರರಿಂದ ಉತ್ತಮ ಪ್ರತಿಕ್ರಿಯೆ ಬಂದಿದೆ ಮತ್ತು ಕಿಮೀ ಫಿಲ್ಟರ್ ಸರಿಯಾಗಿ ಕೆಲಸ ಮಾಡುತ್ತದೆ.</p></details>
+    <details><summary data-k="q4">APK ಮತ್ತು ಸಹಾಯ ಎಲ್ಲಿ ಸಿಗುತ್ತದೆ?</summary><p data-k="a4">ಮೇಲಿನ v1.20.22 ಡೌನ್‌ಲೋಡ್ ಬಟನ್ ಬಳಸಿ. ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡುವ ಮೊದಲು v1.20.22 ಎಂದು ಪರಿಶೀಲಿಸಿ.</p></details>
+    <details><summary data-k="q5">ನನ್ನ ಫೋನ್ ಹೊಸದು ಮತ್ತು RAM ಹೆಚ್ಚಿದೆ — ಯಾವ ಆವೃತ್ತಿ?</summary><p data-k="a5">ಹೊಸ ಮತ್ತು ಹೆಚ್ಚು RAM ಇರುವ ಫೋನ್‌ಗಳಿಗೆ v1.20.22 ಅತ್ಯುತ್ತಮ. ಇದು ಫೋನ್ ಸಾಮರ್ಥ್ಯಕ್ಕೆ ತಕ್ಕಂತೆ ವೇಗ ಸರಿಹೊಂದಿಸುತ್ತದೆ.</p></details>
   </div>
 </section>
 
@@ -696,7 +766,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offse
     </div>
 
     <p class="nvStrategy" style="font-size:20px;text-align:center;margin-bottom:25px;background:#4b1608;border-color:#ff4b00;">
-      <span data-k="vTestTitle">ಹೊಸ / ಹೆಚ್ಚು RAM ಫೋನ್‌ಗಳು: ಮೊದಲು v1.19.20 ಪ್ರಯತ್ನಿಸಿ. ಹಳೆಯ / ಕಡಿಮೆ RAM ಫೋನ್‌ಗಳು: ಮೊದಲು v1.19.10 ಪ್ರಯತ್ನಿಸಿ. ಅಗತ್ಯವಿದ್ದರೆ ಇತರ ಆವೃತ್ತಿಗಳನ್ನು ಪರೀಕ್ಷಿಸಿ.</span>
+      <span data-k="vTestTitle">ಹೊಸ / ಹೆಚ್ಚು RAM ಫೋನ್‌ಗಳು: ಮೊದಲು v1.20.22 ಪ್ರಯತ್ನಿಸಿ. ಹಳೆಯ / ಕಡಿಮೆ RAM ಫೋನ್‌ಗಳು: ಮೊದಲು v1.19.10 ಪ್ರಯತ್ನಿಸಿ. ಅಗತ್ಯವಿದ್ದರೆ ಇತರ ಆವೃತ್ತಿಗಳನ್ನು ಪರೀಕ್ಷಿಸಿ.</span>
     </p>
     <div class="callout" style="margin-bottom:25px;border-left:4px solid #ff4b00;background:#2b100b;">
       <p style="margin:0;color:#fff;font-size:16px;line-height:1.6;" data-k="vSwitchWarning"><b>⚠️ ಮುಖ್ಯ:</b> ನಿಮ್ಮ ಫೋನ್‌ನಲ್ಲಿ ಈಗಾಗಲೇ ಒಂದು ಆವೃತ್ತಿ ಇನ್‌ಸ್ಟಾಲ್ ಆಗಿದ್ದು, ಇನ್ನೊಂದನ್ನು ಪರೀಕ್ಷಿಸಲು ಬಯಸಿದರೆ — ಮೊದಲು ಫೋನ್‌ನಲ್ಲಿರುವ ಆವೃತ್ತಿಯನ್ನು ಅನ್‌ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ, ನಂತರ ಫೈಲ್ ಮ್ಯಾನೇಜರ್ → Downloads ನಲ್ಲಿರುವ APK ಫೈಲ್ ಅನ್ನು ಡಿಲೀಟ್ ಮಾಡಿ. ಅದರ ನಂತರವೇ ಹೊಸ ಆವೃತ್ತಿಯನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ.</p>
@@ -704,13 +774,19 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offse
 
     <div class="detailedVersionsGuide" data-k="vDetailedGuide">
       <b>📌 ಯಾವ ಆವೃತ್ತಿಯನ್ನು ಮೊದಲು ಪ್ರಯತ್ನಿಸಬೇಕು?</b><br>
-      ಹೊಸ / ಹೆಚ್ಚು RAM ಫೋನ್‌ಗಳಲ್ಲಿ ಮೊದಲು <b>v1.19.20</b> ಪ್ರಯತ್ನಿಸಿ — ಬಳಕೆದಾರರಿಂದ ಉತ್ತಮ ಪ್ರತಿಕ್ರಿಯೆ ಬಂದಿದೆ, ಈ ಆವೃತ್ತಿ ಶಕ್ತಿಶಾಲಿಯಾಗಿದೆ ಮತ್ತು ಕಿಮೀ ಫಿಲ್ಟರ್ ಸರಿಯಾಗಿ ಕೆಲಸ ಮಾಡುತ್ತದೆ. ಹಳೆಯ / ಕಡಿಮೆ RAM ಫೋನ್‌ಗಳಲ್ಲಿ ಮೊದಲು v1.19.10 ಪ್ರಯತ್ನಿಸಿ. ಸರಿಯಾಗಿ ಕೆಲಸ ಮಾಡದಿದ್ದರೆ v1.19.6, v1.19.8 ಮತ್ತು v1.18.0 ಅನ್ನು ಒಂದೊಂದಾಗಿ ಪರೀಕ್ಷಿಸಿ. ಫಲಿತಾಂಶಗಳು ಫೋನ್ ಮಾದರಿಯನ್ನು ಅವಲಂಬಿಸಿರುತ್ತವೆ; ಎಲ್ಲ ಫೋನ್‌ಗಳಿಗೂ ಗ್ಯಾರಂಟಿ ಇಲ್ಲ.<br><br>
+      ಹೊಸ / ಹೆಚ್ಚು RAM ಫೋನ್‌ಗಳಲ್ಲಿ ಮೊದಲು <b>v1.20.22</b> ಪ್ರಯತ್ನಿಸಿ — ಇದು ಹೊಸ ಅಪ್ಡೇಟ್ ಆಗಿದ್ದು, ನಿಮ್ಮ ಫೋನ್‌ನ ಸಾಮರ್ಥ್ಯಕ್ಕೆ ಅನುಗುಣವಾಗಿ ವೇಗವನ್ನು ಸರಿಹೊಂದಿಸುತ್ತದೆ. ಹಳೆಯ / ಕಡಿಮೆ RAM ಫೋನ್‌ಗಳಲ್ಲಿ ಮೊದಲು v1.19.10 ಪ್ರಯತ್ನಿಸಿ. ಸರಿಯಾಗಿ ಕೆಲಸ ಮಾಡದಿದ್ದರೆ v1.19.20, v1.19.6, v1.19.8 ಮತ್ತು v1.18.0 ಅನ್ನು ಒಂದೊಂದಾಗಿ ಪರೀಕ್ಷಿಸಿ. ಫಲಿತಾಂಶಗಳು ಫೋನ್ ಮಾದರಿಯನ್ನು ಅವಲಂಬಿಸಿರುತ್ತವೆ; ಎಲ್ಲ ಫೋನ್‌ಗಳಿಗೂ ಗ್ಯಾರಂಟಿ ಇಲ್ಲ.<br><br>
       <b>⚠️ ಆವೃತ್ತಿ ಬದಲಾಯಿಸುವುದು ಹೇಗೆ:</b><br>
       ಒಂದು ಆವೃತ್ತಿ ಇದ್ದು ಇನ್ನೊಂದನ್ನು ಪ್ರಯತ್ನಿಸಲು ಬಯಸಿದರೆ — ಮೊದಲು ಇರುವದನ್ನು ಅನ್‌ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ, ನಂತರ ಫೈಲ್ ಮ್ಯಾನೇಜರ್ → Downloads ನಲ್ಲಿ ಅದೇ APK ಫೈಲ್ ಅನ್ನು ಡಿಲೀಟ್ ಮಾಡಿ. ಅದರ ನಂತರವೇ ಮುಂದಿನ ಆವೃತ್ತಿಯನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ.<br><br>
       <b>🔒 Google Play Protect:</b> Google Play Protect ಅನ್ನು ಆಫ್ ಮಾಡಬೇಡಿ — "Pause" ಮಾಡಿ. ಸೆಟಪ್ ಮುಗಿದ ನಂತರ ಅದನ್ನು ಮತ್ತೆ "ON" ಮಾಡಿ.
     </div>
 
     <div class="version-grid">
+      <div class="card version-card latest-release-card-v12022" style="margin-bottom:0;">
+        <span class="latest-release-tag" data-k="v22Tag">📅 December 1, 2026</span>
+        <h3 data-k="v22Title">Driver Ride Picker v1.20.22</h3>
+        <p data-k="v22Desc">This auto-adjusts from 2ms to 50ms based on your phone's capacity. During this process, initially 3 to 5 rides might be missed. Once the correct speed for your phone's capacity is detected, the chances of missing rides will become very low. Where there is less crowd, you can use Strategy 1. The best is Strategy 2, use it. Where there is heavy crowd, use Strategy 3.</p>
+        <a class="latest-release-btn" href="https://github.com/kingocta472-cpu/driver-backend/releases/download/v1.20.22/app-release.apk" target="_blank" rel="noopener noreferrer" data-k="v22Btn">⬇ Download v1.20.22</a>
+      </div>
       <div class="card version-card latest-release-card-v10">
         <span class="tag latest-release-tag" data-k="v20Tag">⭐ ಹೊಸ ಸುಧಾರಿತ ಆವೃತ್ತಿ • ಬಳಕೆದಾರರಿಂದ ಉತ್ತಮ ಪ್ರತಿಕ್ರಿಯೆ</span>
         <h3 data-k="v20Title">Driver Ride Picker v1.19.20</h3>
@@ -757,17 +833,21 @@ joinMsg:"ನಮ್ಮ WhatsApp ಚಾನೆಲ್ ಅಥವಾ Telegram ಗು�
 joinWaBtn:"🟢 WhatsApp ಚಾನೆಲ್ ಸೇರಿ",
 joinTgBtn:"✈️ Telegram ಗುಂಪು ಸೇರಿ",
 navFeatures:"ವೈಶಿಷ್ಟ್ಯಗಳು",navPlans:"ಯೋಜನೆಗಳು",navGuide:"ಮಾರ್ಗದರ್ಶಿ",navSupport:"ಸಹಾಯ",
-version:"● ಆವೃತ್ತಿ 1.19.20",
+version:"● ಆವೃತ್ತಿ 1.20.22",
 title:"ಇನ್ನಷ್ಟು ಬುದ್ಧಿವಂತಿಕೆಯಿಂದ ರೈಡ್ ಆಯ್ಕೆಮಾಡಿ.",
 intro:"ಆಟೋ, ಕಾರು ಮತ್ತು ಬೈಕ್ ಚಾಲಕರಿಗಾಗಿ ಸಹಾಯಕ ರೈಡ್ ಆಯ್ಕೆ ಸಾಧನ (ವಿಶೇಷವಾಗಿ ಕೈ/ಬೆರಳಿನ ಶಸ್ತ್ರಚಿಕಿತ್ಸೆ ಅಥವಾ ದೈಹಿಕ ಮಿತಿಗಳಿರುವವರಿಗೆ).",
 pill1:"🚗 ಆಟೋ • ಕಾರು • ಬೈಕ್",pill2:"🌐 5 ಭಾಷೆಗಳು",pill3:"🎁 48 ಗಂಟೆ ಉಚಿತ ಟ್ರಯಲ್",
-downloadNote:"APK ಸುರಕ್ಷಿತವಾಗಿ ವಿತರಿಸಲಾಗುತ್ತದೆ. ಹೊಸ v1.19.20 ಆವೃತ್ತಿಯನ್ನು ನೇರವಾಗಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ.",
+downloadNote:"APK ಸುರಕ್ಷಿತವಾಗಿ ವಿತರಿಸಲಾಗುತ್ತದೆ. ಹೊಸ v1.20.22 ಆವೃತ್ತಿಯನ್ನು ನೇರವಾಗಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ.",
 cardTitle:"ನಿಮ್ಮ ರೈಡ್‌ಗಳು. ನಿಮ್ಮ ಫಿಲ್ಟರ್‌ಗಳು.",
 tagline:"ಬುದ್ಧಿವಂತ ಚಾಲನೆ • ಸಮಯ ಉಳಿಸಿ • ಉತ್ತಮ ರೈಡ್!",
 nvEyebrow:"ಹೊಸ ಆವೃತ್ತಿ",nvTitle:"Driver Ride Picker ಆವೃತ್ತಿಗಳು",
-vTestTitle:"ಹೊಸ / ಹೆಚ್ಚು RAM ಫೋನ್‌ಗಳು: ಮೊದಲು v1.19.20 ಪ್ರಯತ್ನಿಸಿ. ಹಳೆಯ / ಕಡಿಮೆ RAM ಫೋನ್‌ಗಳು: ಮೊದಲು v1.19.10 ಪ್ರಯತ್ನಿಸಿ. ಅಗತ್ಯವಿದ್ದರೆ ಇತರ ಆವೃತ್ತಿಗಳನ್ನು ಪರೀಕ್ಷಿಸಿ.",
+vTestTitle:"ಹೊಸ / ಹೆಚ್ಚು RAM ಫೋನ್‌ಗಳು: ಮೊದಲು v1.20.22 ಪ್ರಯತ್ನಿಸಿ. ಹಳೆಯ / ಕಡಿಮೆ RAM ಫೋನ್‌ಗಳು: ಮೊದಲು v1.19.10 ಪ್ರಯತ್ನಿಸಿ. ಅಗತ್ಯವಿದ್ದರೆ ಇತರ ಆವೃತ್ತಿಗಳನ್ನು ಪರೀಕ್ಷಿಸಿ.",
 vSwitchWarning:"<b>⚠️ ಮುಖ್ಯ:</b> ನಿಮ್ಮ ಫೋನ್‌ನಲ್ಲಿ ಈಗಾಗಲೇ ಒಂದು ಆವೃತ್ತಿ ಇನ್‌ಸ್ಟಾಲ್ ಆಗಿದ್ದು, ಇನ್ನೊಂದನ್ನು ಪರೀಕ್ಷಿಸಲು ಬಯಸಿದರೆ — ಮೊದಲು ಫೋನ್‌ನಲ್ಲಿರುವ ಆವೃತ್ತಿಯನ್ನು ಅನ್‌ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ, ನಂತರ ಫೈಲ್ ಮ್ಯಾನೇಜರ್ → Downloads ನಲ್ಲಿರುವ APK ಫೈಲ್ ಅನ್ನು ಡಿಲೀಟ್ ಮಾಡಿ. ಅದರ ನಂತರವೇ ಹೊಸ ಆವೃತ್ತಿಯನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ.",
-vDetailedGuide:"<b>📌 ಯಾವ ಆವೃತ್ತಿಯನ್ನು ಮೊದಲು ಪ್ರಯತ್ನಿಸಬೇಕು?</b><br>ಹೊಸ / ಹೆಚ್ಚು RAM ಫೋನ್‌ಗಳಲ್ಲಿ ಮೊದಲು <b>v1.19.20</b> ಪ್ರಯತ್ನಿಸಿ — ಬಳಕೆದಾರರಿಂದ ಉತ್ತಮ ಪ್ರತಿಕ್ರಿಯೆ ಬಂದಿದೆ, ಈ ಆವೃತ್ತಿ ಶಕ್ತಿಶಾಲಿಯಾಗಿದೆ ಮತ್ತು ಕಿಮೀ ಫಿಲ್ಟರ್ ಸರಿಯಾಗಿ ಕೆಲಸ ಮಾಡುತ್ತದೆ. ಹಳೆಯ / ಕಡಿಮೆ RAM ಫೋನ್‌ಗಳಲ್ಲಿ ಮೊದಲು v1.19.10 ಪ್ರಯತ್ನಿಸಿ. ಸರಿಯಾಗಿ ಕೆಲಸ ಮಾಡದಿದ್ದರೆ v1.19.6, v1.19.8 ಮತ್ತು v1.18.0 ಅನ್ನು ಒಂದೊಂದಾಗಿ ಪರೀಕ್ಷಿಸಿ. ಫಲಿತಾಂಶಗಳು ಫೋನ್ ಮಾದರಿಯನ್ನು ಅವಲಂಬಿಸಿರುತ್ತವೆ; ಎಲ್ಲ ಫೋನ್‌ಗಳಿಗೂ ಗ್ಯಾರಂಟಿ ಇಲ್ಲ.<br><br><b>⚠️ ಆವೃತ್ತಿ ಬದಲಾಯಿಸುವುದು ಹೇಗೆ:</b><br>ಒಂದು ಆವೃತ್ತಿ ಇದ್ದು ಇನ್ನೊಂದನ್ನು ಪ್ರಯತ್ನಿಸಲು ಬಯಸಿದರೆ — ಮೊದಲು ಇರುವದನ್ನು ಅನ್‌ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ, ನಂತರ ಫೈಲ್ ಮ್ಯಾನೇಜರ್ → Downloads ನಲ್ಲಿ ಅದೇ APK ಫೈಲ್ ಅನ್ನು ಡಿಲೀಟ್ ಮಾಡಿ. ಅದರ ನಂತರವೇ ಮುಂದಿನ ಆವೃತ್ತಿಯನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ.<br><br><b>🔒 Google Play Protect:</b> Google Play Protect ಅನ್ನು ಆಫ್ ಮಾಡಬೇಡಿ — Pause ಮಾಡಿ. ಸೆಟಪ್ ಮುಗಿದ ನಂತರ ಅದನ್ನು ಮತ್ತೆ ON ಮಾಡಿ.",
+vDetailedGuide:"<b>📌 ಯಾವ ಆವೃತ್ತಿಯನ್ನು ಮೊದಲು ಪ್ರಯತ್ನಿಸಬೇಕು?</b><br>ಹೊಸ / ಹೆಚ್ಚು RAM ಫೋನ್‌ಗಳಲ್ಲಿ ಮೊದಲು <b>v1.20.22</b> ಪ್ರಯತ್ನಿಸಿ — ಇದು ಹೊಸ ಅಪ್ಡೇಟ್ ಆಗಿದ್ದು, ನಿಮ್ಮ ಫೋನ್‌ನ ಸಾಮರ್ಥ್ಯಕ್ಕೆ ಅನುಗುಣವಾಗಿ ವೇಗವನ್ನು ಸರಿಹೊಂದಿಸುತ್ತದೆ. ಹಳೆಯ / ಕಡಿಮೆ RAM ಫೋನ್‌ಗಳಲ್ಲಿ ಮೊದಲು v1.19.10 ಪ್ರಯತ್ನಿಸಿ. ಸರಿಯಾಗಿ ಕೆಲಸ ಮಾಡದಿದ್ದರೆ v1.19.20, v1.19.6, v1.19.8 ಮತ್ತು v1.18.0 ಅನ್ನು ಒಂದೊಂದಾಗಿ ಪರೀಕ್ಷಿಸಿ. ಫಲಿತಾಂಶಗಳು ಫೋನ್ ಮಾದರಿಯನ್ನು ಅವಲಂಬಿಸಿರುತ್ತವೆ; ಎಲ್ಲ ಫೋನ್‌ಗಳಿಗೂ ಗ್ಯಾರಂಟಿ ಇಲ್ಲ.<br><br><b>⚠️ ಆವೃತ್ತಿ ಬದಲಾಯಿಸುವುದು ಹೇಗೆ:</b><br>ಒಂದು ಆವೃತ್ತಿ ಇದ್ದು ಇನ್ನೊಂದನ್ನು ಪ್ರಯತ್ನಿಸಲು ಬಯಸಿದರೆ — ಮೊದಲು ಇರುವದನ್ನು ಅನ್‌ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ, ನಂತರ ಫೈಲ್ ಮ್ಯಾನೇಜರ್ → Downloads ನಲ್ಲಿ ಅದೇ APK ಫೈಲ್ ಅನ್ನು ಡಿಲೀಟ್ ಮಾಡಿ. ಅದರ ನಂತರವೇ ಮುಂದಿನ ಆವೃತ್ತಿಯನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ.<br><br><b>🔒 Google Play Protect:</b> Google Play Protect ಅನ್ನು ಆಫ್ ಮಾಡಬೇಡಿ — Pause ಮಾಡಿ. ಸೆಟಪ್ ಮುಗಿದ ನಂತರ ಅದನ್ನು ಮತ್ತೆ ON ಮಾಡಿ.",
+v22Tag:"📅 ಡಿಸೆಂಬರ್ 1, 2026",
+v22Title:"Driver Ride Picker v1.20.22",
+v22Desc:"ಇದು ನಿಮ್ಮ ಫೋನ್‌ನ ಸಾಮರ್ಥ್ಯಕ್ಕೆ ಅನುಗುಣವಾಗಿ 2ms ನಿಂದ 50ms ವರೆಗೆ ತಾನಾಗಿಯೇ ಹೊಂದಿಕೊಳ್ಳುತ್ತದೆ. ಈ ಪ್ರಕ್ರಿಯೆಯ ಸಮಯದಲ್ಲಿ ಆರಂಭದಲ್ಲಿ 3 ರಿಂದ 5 ರೈಡ್‌ಗಳು ತಪ್ಪಿಹೋಗಬಹುದು. ನಿಮ್ಮ ಫೋನ್‌ನ ಸಾಮರ್ಥ್ಯದ ವೇಗವನ್ನು ಸರಿಯಾಗಿ ಅರ್ಥಮಾಡಿಕೊಂಡ ನಂತರ, ರೈಡ್ ತಪ್ಪಿಹೋಗುವ ಸಾಧ್ಯತೆಗಳು ಬಹಳ ಕಡಿಮೆಯಾಗುತ್ತವೆ. ಜನಸಂದಣಿ ಕಡಿಮೆ ಇರುವಲ್ಲಿ ನೀವು ಸ್ಟ್ರಾಟಜಿ 1 ಬಳಸಬಹುದು. ಅತ್ಯುತ್ತಮವಾದುದು ಸ್ಟ್ರಾಟಜಿ 2, ಅದನ್ನು ಬಳಸಿ. ಹೆಚ್ಚು ಜನಸಂದಣಿ ಇರುವ ಸ್ಥಳದಲ್ಲಿ ಸ್ಟ್ರಾಟಜಿ 3 ಬಳಸಿ.",
+v22Btn:"⬇ v1.20.22 ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ",v22Btn2:"⬇ v1.20.22 ಡೌನ್‌ಲೋಡ್",
 v20Tag:"⭐ ಹೊಸ ಸುಧಾರಿತ ಆವೃತ್ತಿ • ಬಳಕೆದಾರರಿಂದ ಉತ್ತಮ ಪ್ರತಿಕ್ರಿಯೆ",
 v20Title:"Driver Ride Picker v1.19.20",
 v20Desc:"ಬಳಕೆದಾರರಿಂದ ಒಳ್ಳೆಯ ಪ್ರತಿಕ್ರಿಯೆ ಬಂದಿದೆ — ಈ ಆವೃತ್ತಿ ಶಕ್ತಿಶಾಲಿಯಾಗಿದೆ ಮತ್ತು ಕಿಮೀ ಫಿಲ್ಟರ್ ಸರಿಯಾಗಿ ಕೆಲಸ ಮಾಡುತ್ತದೆ. ನಿಮ್ಮ ಫೋನ್ ಹೊಸದು ಮತ್ತು RAM ಹೆಚ್ಚಿದ್ದರೆ ಈ ಆವೃತ್ತಿಯನ್ನು ಪ್ರಯತ್ನಿಸಿ.",
@@ -836,14 +916,14 @@ perm4:"OTP, ಪಾಸ್‌ವರ್ಡ್ ಅಥವಾ ಪಾವತಿ PIN ಯ�
 permNote:"ರೈಡ್ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಅನುಮತಿಸುವ ಸಂದರ್ಭದಲ್ಲೇ automation ಬಳಸಿ. ನಿಯಮಗಳು ಇದನ್ನು ನಿರ್ಬಂಧಿಸಬಹುದು.",
 legalEyebrow:"LEGAL & POLICIES",legalTitle:"Important Legal Information",legalDesc:"Please read our policies carefully before using the app.",
 ppTitleLegal:"PRIVACY POLICY",tcTitle:"TERMS & CONDITIONS",rpTitle:"REFUND & CANCELLATION",discTitle:"DISCLAIMER",
-ready:"ಪ್ರಾರಂಭಿಸಲು ಸಿದ್ಧವೇ?",readyTitle:"Driver Ride Picker v1.19.20 ಪಡೆಯಿರಿ",
-readyDesc:"ಹೊಸ v1.19.20 APK ಅನ್ನು ನೇರವಾಗಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ.",whatsapp:"WhatsApp ಚಾನೆಲ್",
+ready:"ಪ್ರಾರಂಭಿಸಲು ಸಿದ್ಧವೇ?",readyTitle:"Driver Ride Picker v1.20.22 ಪಡೆಯಿರಿ",
+readyDesc:"ಹೊಸ v1.20.22 APK ಅನ್ನು ನೇರವಾಗಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ.",whatsapp:"WhatsApp ಚಾನೆಲ್",
 faqEyebrow:"ತ್ವರಿತ ಉತ್ತರಗಳು",faqTitle:"ಸಾಮಾನ್ಯ ಪ್ರಶ್ನೆಗಳು",
 q1:"ಯೋಜನೆಗಳು ಅನ್‌ಲಿಮಿಟೆಡ್ ಆಗಿವೆಯೇ?",a1:"ವಿವರಣೆಯ ಪ್ರಕಾರ ಖರೀದಿಸಿದ ಅವಧಿಯಲ್ಲಿ ಅನ್‌ಲಿಮಿಟೆಡ್. ಆಪ್/ಸಹಾಯ ಚಾನೆಲ್‌ನಲ್ಲಿ ಪ್ರಸ್ತುತ ನಿಯಮ ದೃಢಪಡಿಸಿ.",
 q2:"ಪ್ಲಾನ್ ಯಾವಾಗ ಮುಗಿಯುತ್ತದೆ?",a2:"ಖರೀದಿಸಿದ ಸಮಯ ಮುಗಿದ ತಕ್ಷಣ ಪ್ಲಾನ್ ಮುಗಿಯುತ್ತದೆ. ನಂತರ ರೀಚಾರ್ಜ್ ಮಾಡಬೇಕು.",
 q3:"ಎಲ್ಲಾ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್‌ಗಳಲ್ಲಿ ಖಚಿತವಾಗಿ ಕೆಲಸ ಮಾಡುತ್ತದೆಯೇ?",a3:"ಖಚಿತವಲ್ಲ. ಫೋನ್, ಅನುಮತಿ, ಆಪ್ ಆವೃತ್ತಿ ಮತ್ತು ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ನಿಯಮಗಳು ಬದಲಾಗುತ್ತವೆ. ಅನುಮತಿಸಲಾದ ವೈಶಿಷ್ಟ್ಯಗಳನ್ನೇ ಬಳಸಿ.",
-q4:"APK ಮತ್ತು ಸಹಾಯ ಎಲ್ಲಿ ಸಿಗುತ್ತದೆ?",a4:"ಮೇಲಿನ v1.19.20 ಡೌನ್‌ಲೋಡ್ ಬಟನ್ ಬಳಸಿ. ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡುವ ಮೊದಲು v1.19.20 ಎಂದು ಪರಿಶೀಲಿಸಿ.",
-q5:"ನನ್ನ ಫೋನ್ ಹೊಸದು ಮತ್ತು RAM ಹೆಚ್ಚಿದೆ — ಯಾವ ಆವೃತ್ತಿ?",a5:"ಹೊಸ ಮತ್ತು ಹೆಚ್ಚು RAM ಇರುವ ಫೋನ್‌ಗಳಿಗೆ v1.19.20 ಅತ್ಯುತ್ತಮ. ಬಳಕೆದಾರರಿಂದ ಉತ್ತಮ ಪ್ರತಿಕ್ರಿಯೆ ಬಂದಿದೆ ಮತ್ತು ಕಿಮೀ ಫಿಲ್ಟರ್ ಸರಿಯಾಗಿ ಕೆಲಸ ಮಾಡುತ್ತದೆ.",
+q4:"APK ಮತ್ತು ಸಹಾಯ ಎಲ್ಲಿ ಸಿಗುತ್ತದೆ?",a4:"ಮೇಲಿನ v1.20.22 ಡೌನ್‌ಲೋಡ್ ಬಟನ್ ಬಳಸಿ. ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡುವ ಮೊದಲು v1.20.22 ಎಂದು ಪರಿಶೀಲಿಸಿ.",
+q5:"ನನ್ನ ಫೋನ್ ಹೊಸದು ಮತ್ತು RAM ಹೆಚ್ಚಿದೆ — ಯಾವ ಆವೃತ್ತಿ?",a5:"ಹೊಸ ಮತ್ತು ಹೆಚ್ಚು RAM ಇರುವ ಫೋನ್‌ಗಳಿಗೆ v1.20.22 ಅತ್ಯುತ್ತಮ. ಇದು ಫೋನ್ ಸಾಮರ್ಥ್ಯಕ್ಕೆ ತಕ್ಕಂತೆ ವೇಗ ಸರಿಹೊಂದಿಸುತ್ತದೆ.",
 supportEyebrow:"ಸಹಾಯಕ್ಕೆ ನಾವು ಇದ್ದೇವೆ",supportTitle:"ಅಧಿಕೃತ ಸಹಾಯ ಚಾನೆಲ್‌ಗಳು",
 supportDesc:"ಬಿಡುಗಡೆ ಮಾಹಿತಿ, ಸೆಟಪ್ ಸಹಾಯ, ಯೋಜನೆ ಪ್ರಶ್ನೆಗಳು ಮತ್ತು ಪ್ರಕಟಣೆಗಳಿಗಾಗಿ.",
 telegramDesc:"APK ಬಿಡುಗಡೆ ಮತ್ತು ಸಹಾಯ ಪ್ರಕಟಣೆಗಳು.",join:"Telegram ಸೇರಿ",
@@ -856,16 +936,20 @@ joinTitle:"📢 Important Notice — Please Join",
 joinMsg:"It is necessary to join either our WhatsApp channel or Telegram group. Because if you face any problem or other trouble in future, and you stay connected with us — we are fully ready to help you by providing a new app or any assistance. So please definitely join one of the two.",
 joinWaBtn:"🟢 Join WhatsApp Channel",joinTgBtn:"✈️ Join Telegram Group",
 navFeatures:"Features",navPlans:"Plans",navGuide:"Guide",navSupport:"Support",
-version:"● Version 1.19.20",
+version:"● Version 1.20.22",
 title:"Choose rides more intelligently.",
 intro:"An assistive ride-picker tool for auto, car and bike drivers (especially for those with hand/finger surgery or physical limitations).",
 pill1:"🚗 Auto • Car • Bike",pill2:"🌐 5 Languages",pill3:"🎁 48-Hour Free Trial",
-downloadNote:"APK is distributed securely. Download the latest v1.19.20 version directly.",
+downloadNote:"APK is distributed securely. Download the latest v1.20.22 version directly.",
 cardTitle:"Your rides. Your filters.",tagline:"Smart driving • Save time • Better rides!",
 nvEyebrow:"NEW VERSION",nvTitle:"Driver Ride Picker Versions",
-vTestTitle:"New / high-RAM phones: try v1.19.20 first. Old / low-RAM phones: try v1.19.10 first. If needed, test the other versions below.",
+vTestTitle:"New / high-RAM phones: try v1.20.22 first. Old / low-RAM phones: try v1.19.10 first. If needed, test the other versions below.",
 vSwitchWarning:"<b>⚠️ Important:</b> If you already have one version installed and want to test another, first uninstall the current version from your phone, then open File Manager → Downloads and delete the downloaded APK file. Only after that, download the new version.",
-vDetailedGuide:"<b>📌 Which version should you try first?</b><br>On new / high-RAM phones, try <b>v1.19.20</b> first — users report good results, this version is powerful and the KM filter works properly. On old / low-RAM phones, try v1.19.10 first. If it does not work well, test v1.19.6, v1.19.8 and v1.18.0 one by one. Results depend on the phone model; there is no guarantee for every phone.<br><br><b>⚠️ How to switch versions:</b><br>If one version is installed and you want to try another — uninstall the current one first, then delete the same APK file in File Manager → Downloads. Only after that, download the next version.<br><br><b>🔒 Google Play Protect:</b> Do not turn Play Protect off — use Pause. After setup is complete, turn it back ON.",
+vDetailedGuide:"<b>📌 Which version should you try first?</b><br>On new / high-RAM phones, try <b>v1.20.22</b> first — this is a new update that adjusts speed according to your phone's capacity. On old / low-RAM phones, try v1.19.10 first. If it does not work well, test v1.19.20, v1.19.6, v1.19.8 and v1.18.0 one by one. Results depend on the phone model; there is no guarantee for every phone.<br><br><b>⚠️ How to switch versions:</b><br>If one version is installed and you want to try another — uninstall the current one first, then delete the same APK file in File Manager → Downloads. Only after that, download the next version.<br><br><b>🔒 Google Play Protect:</b> Do not turn Play Protect off — use Pause. After setup is complete, turn it back ON.",
+v22Tag:"📅 December 1, 2026",
+v22Title:"Driver Ride Picker v1.20.22",
+v22Desc:"This auto-adjusts from 2ms to 50ms based on your phone's capacity. During this process, initially 3 to 5 rides might be missed. Once the correct speed for your phone's capacity is detected, the chances of missing rides will become very low. Where there is less crowd, you can use Strategy 1. The best is Strategy 2, use it. Where there is heavy crowd, use Strategy 3.",
+v22Btn:"⬇ Download v1.20.22",v22Btn2:"⬇ Download v1.20.22",
 v20Tag:"⭐ New Improved Version • Users Report It Works Great",
 v20Title:"Driver Ride Picker v1.19.20",
 v20Desc:"Users report this version is powerful and the KM filter works properly. If your phone is new and has more RAM, try this version.",
@@ -934,14 +1018,14 @@ perm4:"Never share OTP, passwords or payment PINs with anyone.",
 permNote:"Use automation only where the ride platform allows it. Platform rules may restrict this.",
 legalEyebrow:"LEGAL & POLICIES",legalTitle:"Important Legal Information",legalDesc:"Please read our policies carefully before using the app.",
 ppTitleLegal:"PRIVACY POLICY",tcTitle:"TERMS & CONDITIONS",rpTitle:"REFUND & CANCELLATION",discTitle:"DISCLAIMER",
-ready:"Ready to start?",readyTitle:"Get Driver Ride Picker v1.19.20",
-readyDesc:"Download the new v1.19.20 APK directly.",whatsapp:"WhatsApp Channel",
+ready:"Ready to start?",readyTitle:"Get Driver Ride Picker v1.20.22",
+readyDesc:"Download the new v1.20.22 APK directly.",whatsapp:"WhatsApp Channel",
 faqEyebrow:"QUICK ANSWERS",faqTitle:"Frequently asked questions",
 q1:"Are the plans unlimited?",a1:"As per the description they are unlimited during the purchased period. Confirm the current rules in the app or on the support channel.",
 q2:"When does a plan end?",a2:"The plan ends as soon as the purchased time expires. Recharge is required afterwards.",
 q3:"Does it work on every platform?",a3:"Not guaranteed. Phone, permissions, app version and platform rules vary. Use only permitted features.",
-q4:"Where do I get the APK and support?",a4:"Use the v1.19.20 download button above. Verify it says v1.19.20 before installing.",
-q5:"My phone is new with more RAM — which version?",a5:"v1.19.20 is best for new and high-RAM phones. Users report good results and the KM filter works properly.",
+q4:"Where do I get the APK and support?",a4:"Use the v1.20.22 download button above. Verify it says v1.20.22 before installing.",
+q5:"My phone is new with more RAM — which version?",a5:"v1.20.22 is best for new and high-RAM phones. It automatically adjusts speed to match your phone's capacity.",
 supportEyebrow:"WE ARE HERE TO HELP",supportTitle:"Official support channels",
 supportDesc:"For release info, setup help, plan questions and announcements.",
 telegramDesc:"APK releases and support announcements.",join:"Join Telegram",
@@ -954,16 +1038,20 @@ joinTitle:"📢 महत्वपूर्ण सूचना — कृपय�
 joinMsg:"हमारे WhatsApp चैनल या Telegram ग्रुप में से एक में जुड़ना आवश्यक है। क्योंकि भविष्य में यदि आपको कोई समस्या या अन्य परेशानी हो, और आप हमारे साथ जुड़े रहें — तो नया ऐप देने या किसी भी सहायता में हम पूरी तरह आपकी मदद के लिए तैयार हैं। इसलिए कृपया दोनों में से एक में अवश्य जुड़ें।",
 joinWaBtn:"🟢 WhatsApp चैनल से जुड़ें",joinTgBtn:"✈️ Telegram ग्रुप से जुड़ें",
 navFeatures:"विशेषताएं",navPlans:"प्लान",navGuide:"गाइड",navSupport:"सहायता",
-version:"● वर्ज़न 1.19.20",
+version:"● वर्ज़न 1.20.22",
 title:"अधिक समझदारी से राइड चुनें।",
 intro:"ऑटो, कार और बाइक ड्राइवरों के लिए सहायक राइड चयन टूल (विशेषकर हाथ/उंगली की सर्जरी या शारीरिक सीमाओं वालों के लिए)।",
 pill1:"🚗 ऑटो • कार • बाइक",pill2:"🌐 5 भाषाएं",pill3:"🎁 48 घंटे फ्री ट्रायल",
-downloadNote:"APK सुरक्षित रूप से वितरित किया जाता है। नवीनतम v1.19.20 सीधे डाउनलोड करें।",
+downloadNote:"APK सुरक्षित रूप से वितरित किया जाता है। नवीनतम v1.20.22 सीधे डाउनलोड करें।",
 cardTitle:"आपकी राइड्स। आपके फिल्टर।",tagline:"स्मार्ट ड्राइविंग • समय बचाएं • बेहतर राइड!",
 nvEyebrow:"नया वर्ज़न",nvTitle:"Driver Ride Picker वर्ज़न",
-vTestTitle:"नए / ज़्यादा RAM वाले फोन: पहले v1.19.20 आज़माएं। पुराने / कम RAM फोन: पहले v1.19.10 आज़माएं। ज़रूरत हो तो अन्य वर्ज़न भी टेस्ट करें।",
+vTestTitle:"नए / ज़्यादा RAM वाले फोन: पहले v1.20.22 आज़माएं। पुराने / कम RAM फोन: पहले v1.19.10 आज़माएं। ज़रूरत हो तो अन्य वर्ज़न भी टेस्ट करें।",
 vSwitchWarning:"<b>⚠️ ज़रूरी:</b> अगर आपके फोन में पहले से एक वर्ज़न इंस्टॉल है और आप दूसरा टेस्ट करना चाहते हैं — पहले मौजूदा वर्ज़न अनइंस्टॉल करें, फिर File Manager → Downloads में जाकर APK फाइल डिलीट करें। उसके बाद ही नया वर्ज़न डाउनलोड करें।",
-vDetailedGuide:"<b>📌 पहले कौन-सा वर्ज़न आज़माएं?</b><br>नए / ज़्यादा RAM वाले फोन पर पहले <b>v1.19.20</b> आज़माएं — यूज़र्स से अच्छी प्रतिक्रिया मिली है, यह वर्ज़न पावरफुल है और KM फिल्टर सही काम करता है। पुराने / कम RAM फोन पर पहले v1.19.10 आज़माएं। ठीक से काम न करे तो v1.19.6, v1.19.8 और v1.18.0 एक-एक करके टेस्ट करें। नतीजे फोन मॉडल पर निर्भर हैं; हर फोन के लिए गारंटी नहीं है।<br><br><b>⚠️ वर्ज़न कैसे बदलें:</b><br>एक वर्ज़न इंस्टॉल है और दूसरा आज़माना है — पहले मौजूदा अनइंस्टॉल करें, फिर File Manager → Downloads में वही APK फाइल डिलीट करें। उसके बाद ही अगला वर्ज़न डाउनलोड करें।<br><br><b>🔒 Google Play Protect:</b> Play Protect को बंद न करें — Pause करें। सेटअप पूरा होने के बाद इसे फिर ON कर दें।",
+vDetailedGuide:"<b>📌 पहले कौन-सा वर्ज़न आज़माएं?</b><br>नए / ज़्यादा RAM वाले फोन पर पहले <b>v1.20.22</b> आज़माएं — यह नया अपडेट है जो आपके फोन की क्षमता के अनुसार स्पीड सेट करता है। पुराने / कम RAM फोन पर पहले v1.19.10 आज़माएं। ठीक से काम न करे तो v1.19.20, v1.19.6, v1.19.8 और v1.18.0 एक-एक करके टेस्ट करें। नतीजे फोन मॉडल पर निर्भर हैं; हर फोन के लिए गारंटी नहीं है।<br><br><b>⚠️ वर्ज़न कैसे बदलें:</b><br>एक वर्ज़न इंस्टॉल है और दूसरा आज़माना है — पहले मौजूदा अनइंस्टॉल करें, फिर File Manager → Downloads में वही APK फाइल डिलीट करें। उसके बाद ही अगला वर्ज़न डाउनलोड करें।<br><br><b>🔒 Google Play Protect:</b> Play Protect को बंद न करें — Pause करें। सेटअप पूरा होने के बाद इसे फिर ON कर दें।",
+v22Tag:"📅 1 दिसंबर 2026",
+v22Title:"Driver Ride Picker v1.20.22",
+v22Desc:"यह आपके फोन की क्षमता के अनुसार 2ms से 50ms तक खुद ऑटो-एडजस्ट होता है। इस प्रक्रिया के दौरान शुरू में 3 से 5 राइड तक मिस हो सकते हैं। आपके फोन की क्षमता का स्पीड सही पकड़ लिया, उसके बाद राइड मिस होने के चांसेस बहुत कम हो जाएंगे। भीड़ कम हो वहां स्ट्रैटेजी 1 यूज कर सकते हो। सबसे बेहतर स्ट्रैटेजी 2, यूज करो। ज्यादा भीड़ की जगह स्ट्रैटेजी 3, यूज करो।",
+v22Btn:"⬇ v1.20.22 डाउनलोड करें",v22Btn2:"⬇ v1.20.22 डाउनलोड",
 v20Tag:"⭐ नया सुधरा वर्ज़न • यूज़र्स से अच्छी प्रतिक्रिया",
 v20Title:"Driver Ride Picker v1.19.20",
 v20Desc:"यूज़र्स बताते हैं कि यह वर्ज़न पावरफुल है और KM फिल्टर सही काम करता है। अगर आपका फोन नया है और RAM ज़्यादा है, तो यह वर्ज़न आज़माएं।",
@@ -1032,14 +1120,14 @@ perm4:"OTP, पासवर्ड या पेमेंट PIN किसी स
 permNote:"ऑटोमेशन सिर्फ तब इस्तेमाल करें जब राइड प्लेटफॉर्म इसकी अनुमति दे। नियम इसे रोक सकते हैं।",
 legalEyebrow:"LEGAL & POLICIES",legalTitle:"Important Legal Information",legalDesc:"Please read our policies carefully before using the app.",
 ppTitleLegal:"PRIVACY POLICY",tcTitle:"TERMS & CONDITIONS",rpTitle:"REFUND & CANCELLATION",discTitle:"DISCLAIMER",
-ready:"शुरू करने के लिए तैयार?",readyTitle:"Driver Ride Picker v1.19.20 पाएं",
-readyDesc:"नया v1.19.20 APK सीधे डाउनलोड करें।",whatsapp:"WhatsApp चैनल",
+ready:"शुरू करने के लिए तैयार?",readyTitle:"Driver Ride Picker v1.20.22 पाएं",
+readyDesc:"नया v1.20.22 APK सीधे डाउनलोड करें।",whatsapp:"WhatsApp चैनल",
 faqEyebrow:"तुरंत जवाब",faqTitle:"आम सवाल",
 q1:"क्या प्लान अनलिमिटेड हैं?",a1:"विवरण के अनुसार खरीदी गई अवधि में अनलिमिटेड। मौजूदा नियम ऐप या सहायता चैनल पर जांचें।",
 q2:"प्लान कब खत्म होता है?",a2:"खरीदा गया समय खत्म होते ही प्लान खत्म हो जाता है। उसके बाद रिचार्ज जरूरी है।",
 q3:"क्या हर प्लेटफॉर्म पर पक्का काम करता है?",a3:"गारंटी नहीं। फोन, परमिशन, ऐप वर्ज़न और प्लेटफॉर्म नियम बदलते हैं। सिर्फ अनुमत फीचर इस्तेमाल करें।",
-q4:"APK और सहायता कहां मिलेगी?",a4:"ऊपर दिया v1.19.20 डाउनलोड बटन इस्तेमाल करें। इंस्टॉल से पहले v1.19.20 जांचें।",
-q5:"मेरा फोन नया है और RAM ज़्यादा है — कौन-सा वर्ज़न?",a5:"नए और ज़्यादा RAM वाले फोन के लिए v1.19.20 सबसे अच्छा है। यूज़र्स से अच्छी प्रतिक्रिया है और KM फिल्टर सही काम करता है।",
+q4:"APK और सहायता कहां मिलेगी?",a4:"ऊपर दिया v1.20.22 डाउनलोड बटन इस्तेमाल करें। इंस्टॉल से पहले v1.20.22 जांचें।",
+q5:"मेरा फोन नया है और RAM ज़्यादा है — कौन-सा वर्ज़न?",a5:"नए और ज़्यादा RAM वाले फोन के लिए v1.20.22 सबसे अच्छा है। यह फोन की क्षमता के अनुसार स्पीड सेट करता है।",
 supportEyebrow:"हम मदद के लिए हैं",supportTitle:"आधिकारिक सहायता चैनल",
 supportDesc:"रिलीज़ जानकारी, सेटअप सहायता, प्लान सवाल और घोषणाओं के लिए।",
 telegramDesc:"APK रिलीज़ और सहायता घोषणाएं।",join:"Telegram जॉइन करें",
@@ -1052,16 +1140,20 @@ joinTitle:"📢 ముఖ్యమైన సూచన — దయచేసి చ
 joinMsg:"మా WhatsApp ఛానెల్ లేదా Telegram గ్రూప్‌లో ఒకదానిలో చేరడం అవసరం. ఎందుకంటే భవిష్యత్తులో మీకు ఏదైనా సమస్య లేదా ఇబ్బంది వస్తే, మీరు మాతో ఉంటే — కొత్త యాప్ ఇవ్వడం లేదా ఏదైనా సహాయం చేయడంలో మేము పూర్తిగా మీకు సహాయం చేయడానికి సిద్ధంగా ఉన్నాము. కాబట్టి దయచేసి రెండింటిలో ఒకదానిలో తప్పక చేరండి.",
 joinWaBtn:"🟢 WhatsApp ఛానెల్‌లో చేరండి",joinTgBtn:"✈️ Telegram గ్రూప్‌లో చేరండి",
 navFeatures:"ఫీచర్లు",navPlans:"ప్లాన్లు",navGuide:"గైడ్",navSupport:"సహాయం",
-version:"● వెర్షన్ 1.19.20",
+version:"● వెర్షన్ 1.20.22",
 title:"మరింత తెలివిగా రైడ్ ఎంచుకోండి.",
 intro:"ఆటో, కారు, బైక్ డ్రైవర్లకు సహాయక రైడ్ ఎంపిక సాధనం (ముఖ్యంగా చేతి/వేలు శస్త్రచికిత్స లేదా శారీరక పరిమితులు ఉన్నవారికి).",
 pill1:"🚗 ఆటో • కారు • బైక్",pill2:"🌐 5 భాషలు",pill3:"🎁 48 గంటల ఉచిత ట్రయల్",
-downloadNote:"APK సురక్షితంగా పంపిణీ చేయబడుతుంది. లేటెస్ట్ v1.19.20 నేరుగా డౌన్‌లోడ్ చేయండి.",
+downloadNote:"APK సురక్షితంగా పంపిణీ చేయబడుతుంది. లేటెస్ట్ v1.20.22 నేరుగా డౌన్‌లోడ్ చేయండి.",
 cardTitle:"మీ రైడ్లు. మీ ఫిల్టర్లు.",tagline:"స్మార్ట్ డ్రైవింగ్ • సమయం ఆదా • మంచి రైడ్లు!",
 nvEyebrow:"కొత్త వెర్షన్",nvTitle:"Driver Ride Picker వెర్షన్లు",
-vTestTitle:"కొత్త / ఎక్కువ RAM ఫోన్లు: మొదట v1.19.20 ప్రయత్నించండి. పాత / తక్కువ RAM ఫోన్లు: మొదట v1.19.10 ప్రయత్నించండి. అవసరమైతే ఇతర వెర్షన్లను పరీక్షించండి.",
+vTestTitle:"కొత్త / ఎక్కువ RAM ఫోన్లు: మొదట v1.20.22 ప్రయత్నించండి. పాత / తక్కువ RAM ఫోన్లు: మొదట v1.19.10 ప్రయత్నించండి. అవసరమైతే ఇతర వెర్షన్లను పరీక్షించండి.",
 vSwitchWarning:"<b>⚠️ ముఖ్యం:</b> మీ ఫోన్‌లో ఇప్పటికే ఒక వెర్షన్ ఇన్‌స్టాల్ ఉండి, మరొకటి పరీక్షించాలంటే — మొదట ఉన్న వెర్షన్‌ను అన్‌ఇన్‌స్టాల్ చేయండి, తర్వాత File Manager → Downloads లో ఆ APK ఫైల్‌ను డిలీట్ చేయండి. ఆ తర్వాతే కొత్త వెర్షన్ డౌన్‌లోడ్ చేయండి.",
-vDetailedGuide:"<b>📌 మొదట ఏ వెర్షన్ ప్రయత్నించాలి?</b><br>కొత్త / ఎక్కువ RAM ఫోన్లలో మొదట <b>v1.19.20</b> ప్రయత్నించండి — యూజర్ల నుండి మంచి స్పందన వచ్చింది, ఈ వెర్షన్ పవర్‌ఫుల్ మరియు KM ఫిల్టర్ సరిగ్గా పనిచేస్తుంది. పాత / తక్కువ RAM ఫోన్లలో మొదట v1.19.10 ప్రయత్నించండి. సరిగ్గా పనిచేయకపోతే v1.19.6, v1.19.8 మరియు v1.18.0 ఒక్కొక్కటిగా పరీక్షించండి. ఫలితాలు ఫోన్ మోడల్‌పై ఆధారపడి ఉంటాయి; అన్ని ఫోన్లకూ హామీ లేదు.<br><br><b>⚠️ వెర్షన్ ఎలా మార్చాలి:</b><br>ఒక వెర్షన్ ఉండి మరొకటి ప్రయత్నించాలంటే — మొదట ఉన్నదాన్ని అన్‌ఇన్‌స్టాల్ చేయండి, తర్వాత File Manager → Downloads లో అదే APK ఫైల్ డిలీట్ చేయండి. ఆ తర్వాతే తదుపరి వెర్షన్ డౌన్‌లోడ్ చేయండి.<br><br><b>🔒 Google Play Protect:</b> Play Protect ను ఆఫ్ చేయవద్దు — Pause చేయండి. సెటప్ పూర్తయిన తర్వాత తిరిగి ON చేయండి.",
+vDetailedGuide:"<b>📌 మొదట ఏ వెర్షన్ ప్రయత్నించాలి?</b><br>కొత్త / ఎక్కువ RAM ఫోన్లలో మొదట <b>v1.20.22</b> ప్రయత్నించండి — ఇది కొత్త అప్‌డేట్, ఇది మీ ఫోన్ సామర్థ్యానికి అనుగుణంగా వేగాన్ని సర్దుబాటు చేస్తుంది. పాత / తక్కువ RAM ఫోన్లలో మొదట v1.19.10 ప్రయత్నించండి. సరిగ్గా పనిచేయకపోతే v1.19.20, v1.19.6, v1.19.8 మరియు v1.18.0 ఒక్కొక్కటిగా పరీక్షించండి. ఫలితాలు ఫోన్ మోడల్‌పై ఆధారపడి ఉంటాయి; అన్ని ఫోన్లకూ హామీ లేదు.<br><br><b>⚠️ వెర్షన్ ఎలా మార్చాలి:</b><br>ఒక వెర్షన్ ఉండి మరొకటి ప్రయత్నించాలంటే — మొదట ఉన్నదాన్ని అన్‌ఇన్‌స్టాల్ చేయండి, తర్వాత File Manager → Downloads లో అదే APK ఫైల్ డిలీట్ చేయండి. ఆ తర్వాతే తదుపరి వెర్షన్ డౌన్‌లోడ్ చేయండి.<br><br><b>🔒 Google Play Protect:</b> Play Protect ను ఆఫ్ చేయవద్దు — Pause చేయండి. సెటప్ పూర్తయిన తర్వాత తిరిగి ON చేయండి.",
+v22Tag:"📅 డిసెంబర్ 1, 2026",
+v22Title:"Driver Ride Picker v1.20.22",
+v22Desc:"ఇది మీ ఫోన్ సామర్థ్యాన్ని బట్టి 2ms నుండి 50ms వరకు దానంతట అదే సర్దుబాటు అవుతుంది. ఈ ప్రక్రియలో మొదట్లో 3 నుండి 5 రైడ్‌ల వరకు మిస్ అయ్యే అవకాశం ఉంది. మీ ఫోన్ సామర్థ్యానికి సరైన వేగం అర్థమైన తర్వాత, రైడ్ మిస్ అయ్యే అవకాశాలు చాలా తగ్గిపోతాయి. రద్దీ తక్కువగా ఉన్న చోట స్ట్రాటజీ 1 వాడవచ్చు. బెస్ట్ స్ట్రాటజీ 2, వాడండి. ఎక్కువ రద్దీ ఉన్న చోట స్ట్రాటజీ 3 వాడండి.",
+v22Btn:"⬇ v1.20.22 డౌన్‌లోడ్ చేయండి",v22Btn2:"⬇ v1.20.22 డౌన్‌లోడ్",
 v20Tag:"⭐ కొత్త మెరుగైన వెర్షన్ • యూజర్ల నుండి మంచి స్పందన",
 v20Title:"Driver Ride Picker v1.19.20",
 v20Desc:"యూజర్లు ఈ వెర్షన్ పవర్‌ఫుల్ అని, KM ఫిల్టర్ సరిగ్గా పనిచేస్తుందని చెబుతున్నారు. మీ ఫోన్ కొత్తది, RAM ఎక్కువ ఉంటే ఈ వెర్షన్ ప్రయత్నించండి.",
@@ -1130,14 +1222,14 @@ perm4:"OTP, పాస్‌వర్డ్ లేదా పేమెంట్ PI
 permNote:"రైడ్ ప్లాట్‌ఫారమ్ అనుమతించినప్పుడే ఆటోమేషన్ ఉపయోగించండి. నియమాలు దీన్ని నిర్బంధించవచ్చు.",
 legalEyebrow:"LEGAL & POLICIES",legalTitle:"Important Legal Information",legalDesc:"Please read our policies carefully before using the app.",
 ppTitleLegal:"PRIVACY POLICY",tcTitle:"TERMS & CONDITIONS",rpTitle:"REFUND & CANCELLATION",discTitle:"DISCLAIMER",
-ready:"ప్రారంభించడానికి సిద్ధమా?",readyTitle:"Driver Ride Picker v1.19.20 పొందండి",
-readyDesc:"కొత్త v1.19.20 APK ను నేరుగా డౌన్‌లోడ్ చేయండి.",whatsapp:"WhatsApp ఛానెల్",
+ready:"ప్రారంభించడానికి సిద్ధమా?",readyTitle:"Driver Ride Picker v1.20.22 పొందండి",
+readyDesc:"కొత్త v1.20.22 APK ను నేరుగా డౌన్‌లోడ్ చేయండి.",whatsapp:"WhatsApp ఛానెల్",
 faqEyebrow:"త్వరిత సమాధానాలు",faqTitle:"సాధారణ ప్రశ్నలు",
 q1:"ప్లాన్లు అన్‌లిమిటెడ్‌గా ఉన్నాయా?",a1:"వివరణ ప్రకారం కొన్ని వ్యవధిలో అన్‌లిమిటెడ్. ప్రస్తుత నియమాలు యాప్ లేదా సహాయ ఛానెల్‌లో నిర్ధారించండి.",
 q2:"ప్లాన్ ఎప్పుడు ముగుస్తుంది?",a2:"కొన్న సమయం ముగిసిన వెంటనే ప్లాన్ ముగుస్తుంది. తర్వాత రీఛార్జ్ అవసరం.",
 q3:"అన్ని ప్లాట్‌ఫారమ్‌లలో ఖచ్చితంగా పనిచేస్తుందా?",a3:"హామీ లేదు. ఫోన్, అనుమతులు, యాప్ వెర్షన్ మరియు ప్లాట్‌ఫారమ్ నియమాలు మారుతాయి. అనుమతించిన ఫీచర్లే ఉపయోగించండి.",
-q4:"APK మరియు సహాయం ఎక్కడ దొరుకుతుంది?",a4:"పైన ఉన్న v1.19.20 డౌన్‌లోడ్ బటన్ ఉపయోగించండి. ఇన్‌స్టాల్ చేయడానికి ముందు v1.19.20 అని తనిఖీ చేయండి.",
-q5:"నా ఫోన్ కొత్తది, RAM ఎక్కువ — ఏ వెర్షన్?",a5:"కొత్త మరియు ఎక్కువ RAM ఫోన్లకు v1.19.20 ఉత్తమం. యూజర్ల నుండి మంచి స్పందన ఉంది, KM ఫిల్టర్ సరిగ్గా పనిచేస్తుంది.",
+q4:"APK మరియు సహాయం ఎక్కడ దొరుకుతుంది?",a4:"పైన ఉన్న v1.20.22 డౌన్‌లోడ్ బటన్ ఉపయోగించండి. ఇన్‌స్టాల్ చేయడానికి ముందు v1.20.22 అని తనిఖీ చేయండి.",
+q5:"నా ఫోన్ కొత్తది, RAM ఎక్కువ — ఏ వెర్షన్?",a5:"కొత్త మరియు ఎక్కువ RAM ఫోన్లకు v1.20.22 ఉత్తమం. ఇది ఫోన్ సామర్థ్యానికి తగ్గట్టుగా వేగాన్ని సర్దుబాటు చేస్తుంది.",
 supportEyebrow:"సహాయానికి మేము ఉన్నాము",supportTitle:"అధికారిక సహాయ ఛానెల్‌లు",
 supportDesc:"రిలీజ్ సమాచారం, సెటప్ సహాయం, ప్లాన్ ప్రశ్నలు మరియు ప్రకటనల కోసం.",
 telegramDesc:"APK రిలీజ్‌లు మరియు సహాయ ప్రకటనలు.",join:"Telegram లో చేరండి",
@@ -1150,16 +1242,20 @@ joinTitle:"📢 முக்கிய அறிவிப்பு — தயவ�
 joinMsg:"எங்கள் WhatsApp சேனல் அல்லது Telegram குழுவில் ஒன்றில் சேர்வது அவசியம். ஏனெனில் எதிர்காலத்தில் உங்களுக்கு ஏதேனும் பிரச்சனை அல்லது இடையூறு ஏற்பட்டால், நீங்கள் எங்களுடன் இருந்தால் — புதிய ஆப் வழங்குவது அல்லது எந்த உதவியும் செய்வதில் நாங்கள் முழுமையாக உங்களுக்கு உதவ தயாராக உள்ளோம். எனவே தயவுசெய்து இரண்டில் ஒன்றில் கட்டாயம் சேருங்கள்.",
 joinWaBtn:"🟢 WhatsApp சேனலில் சேருங்கள்",joinTgBtn:"✈️ Telegram குழுவில் சேருங்கள்",
 navFeatures:"அம்சங்கள்",navPlans:"திட்டங்கள்",navGuide:"வழிகாட்டி",navSupport:"உதவி",
-version:"● பதிப்பு 1.19.20",
+version:"● பதிப்பு 1.20.22",
 title:"மேலும் புத்திசாலித்தனமாக ரைட் தேர்வு செய்யுங்கள்.",
 intro:"ஆட்டோ, கார் மற்றும் பைக் ஓட்டுநர்களுக்கான உதவி ரைட் தேர்வு கருவி (குறிப்பாக கை/விரல் அறுவை சிகிச்சை அல்லது உடல் குறைபாடு உள்ளவர்களுக்கு).",
 pill1:"🚗 ஆட்டோ • கார் • பைக்",pill2:"🌐 5 மொழிகள்",pill3:"🎁 48 மணி நேர இலவச ட்ரயல்",
-downloadNote:"APK பாதுகாப்பாக வழங்கப்படுகிறது. சமீபத்திய v1.19.20 நேரடியாக பதிவிறக்கவும்.",
+downloadNote:"APK பாதுகாப்பாக வழங்கப்படுகிறது. சமீபத்திய v1.20.22 நேரடியாக பதிவிறக்கவும்.",
 cardTitle:"உங்கள் ரைடுகள். உங்கள் ஃபில்டர்கள்.",tagline:"ஸ்மார்ட் ஓட்டம் • நேரம் சேமி • சிறந்த ரைடுகள்!",
 nvEyebrow:"புதிய பதிப்பு",nvTitle:"Driver Ride Picker பதிப்புகள்",
-vTestTitle:"புதிய / அதிக RAM போன்கள்: முதலில் v1.19.20 முயற்சிக்கவும். பழைய / குறைந்த RAM போன்கள்: முதலில் v1.19.10 முயற்சிக்கவும். தேவைப்பட்டால் மற்ற பதிப்புகளையும் சோதிக்கவும்.",
+vTestTitle:"புதிய / அதிக RAM போன்கள்: முதலில் v1.20.22 முயற்சிக்கவும். பழைய / குறைந்த RAM போன்கள்: முதலில் v1.19.10 முயற்சிக்கவும். தேவைப்பட்டால் மற்ற பதிப்புகளையும் சோதிக்கவும்.",
 vSwitchWarning:"<b>⚠️ முக்கியம்:</b> உங்கள் போனில் ஏற்கனவே ஒரு பதிப்பு நிறுவப்பட்டு, இன்னொன்றை சோதிக்க விரும்பினால் — முதலில் தற்போதைய பதிப்பை அன்-இன்ஸ்டால் செய்யுங்கள், பிறகு File Manager → Downloads இல் உள்ள APK கோப்பை நீக்குங்கள். அதன் பிறகே புதிய பதிப்பை பதிவிறக்குங்கள்.",
-vDetailedGuide:"<b>📌 முதலில் எந்த பதிப்பை முயற்சிக்க வேண்டும்?</b><br>புதிய / அதிக RAM போன்களில் முதலில் <b>v1.19.20</b> முயற்சிக்கவும் — பயனர்களிடம் நல்ல வரவேற்பு உள்ளது, இந்த பதிப்பு சக்திவாய்ந்தது மற்றும் KM ஃபில்டர் சரியாக வேலை செய்கிறது. பழைய / குறைந்த RAM போன்களில் முதலில் v1.19.10 முயற்சிக்கவும். சரியாக வேலை செய்யவில்லை என்றால் v1.19.6, v1.19.8 மற்றும் v1.18.0 ஒவ்வொன்றாக சோதிக்கவும். முடிவுகள் போன் மாடலைப் பொறுத்தது; எல்லா போன்களுக்கும் உத்தரவாதம் இல்லை.<br><br><b>⚠️ பதிப்பை மாற்றுவது எப்படி:</b><br>ஒரு பதிப்பு இருந்து இன்னொன்றை முயற்சிக்க வேண்டுமெனில் — முதலில் இருப்பதை அன்-இன்ஸ்டால் செய்யுங்கள், பிறகு File Manager → Downloads இல் அதே APK கோப்பை நீக்குங்கள். அதன் பிறகே அடுத்த பதிப்பை பதிவிறக்குங்கள்.<br><br><b>🔒 Google Play Protect:</b> Play Protect ஐ ஆஃப் செய்ய வேண்டாம் — Pause செய்யுங்கள். செட்டப் முடிந்ததும் மீண்டும் ON செய்யுங்கள்.",
+vDetailedGuide:"<b>📌 முதலில் எந்த பதிப்பை முயற்சிக்க வேண்டும்?</b><br>புதிய / அதிக RAM போன்களில் முதலில் <b>v1.20.22</b> முயற்சிக்கவும் — இது புதிய அப்டேட், இது உங்கள் ஃபோனின் திறனுக்கேற்ப வேகத்தை சரிசெய்யும். பழைய / குறைந்த RAM போன்களில் முதலில் v1.19.10 முயற்சிக்கவும். சரியாக வேலை செய்யவில்லை என்றால் v1.19.20, v1.19.6, v1.19.8 மற்றும் v1.18.0 ஒவ்வொன்றாக சோதிக்கவும். முடிவுகள் போன் மாடலைப் பொறுத்தது; எல்லா போன்களுக்கும் உத்தரவாதம் இல்லை.<br><br><b>⚠️ பதிப்பை மாற்றுவது எப்படி:</b><br>ஒரு பதிப்பு இருந்து இன்னொன்றை முயற்சிக்க வேண்டுமெனில் — முதலில் இருப்பதை அன்-இன்ஸ்டால் செய்யுங்கள், பிறகு File Manager → Downloads இல் அதே APK கோப்பை நீக்குங்கள். அதன் பிறகே அடுத்த பதிப்பை பதிவிறக்குங்கள்.<br><br><b>🔒 Google Play Protect:</b> Play Protect ஐ ஆஃப் செய்ய வேண்டாம் — Pause செய்யுங்கள். செட்டப் முடிந்ததும் மீண்டும் ON செய்யுங்கள்.",
+v22Tag:"📅 டிசம்பர் 1, 2026",
+v22Title:"Driver Ride Picker v1.20.22",
+v22Desc:"இது உங்கள் ஃபோனின் திறனுக்கேற்ப 2ms முதல் 50ms வரை தானாகவே மாறும். இந்தச் செயல்பாட்டின் போது ஆரம்பத்தில் 3 முதல் 5 ரைடுகள் வரை தவறவிடப்படலாம். உங்கள் ஃபோனின் திறனுக்கான வேகம் சரியாகப் புரிந்த பிறகு, ரைடுகள் தவறவிடும் வாய்ப்புகள் மிகக் குறைவாகிவிடும். கூட்டம் குறைவாக உள்ள இடத்தில் ஸ்ட்ராடஜி 1 பயன்படுத்தலாம். சிறந்தது ஸ்ட்ராடஜி 2, அதைப் பயன்படுத்துங்கள். அதிக கூட்டம் உள்ள இடத்தில் ஸ்ட்ராடஜி 3 பயன்படுத்துங்கள்.",
+v22Btn:"⬇ v1.20.22 பதிவிறக்கவும்",v22Btn2:"⬇ v1.20.22 பதிவிறக்கம்",
 v20Tag:"⭐ புதிய மேம்பட்ட பதிப்பு • பயனர்களிடம் நல்ல வரவேற்பு",
 v20Title:"Driver Ride Picker v1.19.20",
 v20Desc:"இந்த பதிப்பு சக்திவாய்ந்தது, KM ஃபில்டர் சரியாக வேலை செய்கிறது என்று பயனர்கள் கூறுகிறார்கள். உங்கள் போன் புதியது மற்றும் அதிக RAM இருந்தால் இந்த பதிப்பை முயற்சிக்கவும்.",
@@ -1228,14 +1324,14 @@ perm4:"OTP, கடவுச்சொல் அல்லது பேமெண்
 permNote:"ரைட் தளம் அனுமதிக்கும் இடத்தில் மட்டுமே ஆட்டோமேஷனைப் பயன்படுத்துங்கள். விதிகள் இதை கட்டுப்படுத்தலாம்.",
 legalEyebrow:"LEGAL & POLICIES",legalTitle:"Important Legal Information",legalDesc:"Please read our policies carefully before using the app.",
 ppTitleLegal:"PRIVACY POLICY",tcTitle:"TERMS & CONDITIONS",rpTitle:"REFUND & CANCELLATION",discTitle:"DISCLAIMER",
-ready:"தொடங்க தயாரா?",readyTitle:"Driver Ride Picker v1.19.20 பெறுங்கள்",
-readyDesc:"புதிய v1.19.20 APK ஐ நேரடியாக பதிவிறக்கவும்.",whatsapp:"WhatsApp சேனல்",
+ready:"தொடங்க தயாரா?",readyTitle:"Driver Ride Picker v1.20.22 பெறுங்கள்",
+readyDesc:"புதிய v1.20.22 APK ஐ நேரடியாக பதிவிறக்கவும்.",whatsapp:"WhatsApp சேனல்",
 faqEyebrow:"விரைவு பதில்கள்",faqTitle:"அடிக்கடி கேட்கப்படும் கேள்விகள்",
 q1:"திட்டங்கள் அன்லிமிட்டெட் ஆனவையா?",a1:"விவரத்தின்படி வாங்கிய காலத்தில் அன்லிமிட்டெட். தற்போதைய விதிகளை ஆப் அல்லது உதவி சேனலில் உறுதி செய்யுங்கள்.",
 q2:"திட்டம் எப்போது முடிகிறது?",a2:"வாங்கிய நேரம் முடிந்த உடனே திட்டம் முடிகிறது. பிறகு ரீசார்ஜ் தேவை.",
 q3:"எல்லா தளங்களிலும் உறுதியாக வேலை செய்யுமா?",a3:"உத்தரவாதம் இல்லை. போன், அனுமதிகள், ஆப் பதிப்பு மற்றும் தள விதிகள் மாறும். அனுமதிக்கப்பட்ட அம்சங்களையே பயன்படுத்துங்கள்.",
-q4:"APK மற்றும் உதவி எங்கே கிடைக்கும்?",a4:"மேலே உள்ள v1.19.20 பதிவிறக்க பொத்தானை பயன்படுத்துங்கள். நிறுவும் முன் v1.19.20 என்பதை சரிபார்க்கவும்.",
-q5:"என் போன் புதியது, RAM அதிகம் — எந்த பதிப்பு?",a5:"புதிய மற்றும் அதிக RAM போன்களுக்கு v1.19.20 சிறந்தது. பயனர்களிடம் நல்ல வரவேற்பு உள்ளது, KM ஃபில்டர் சரியாக வேலை செய்கிறது.",
+q4:"APK மற்றும் உதவி எங்கே கிடைக்கும்?",a4:"மேலே உள்ள v1.20.22 பதிவிறக்க பொத்தானை பயன்படுத்துங்கள். நிறுவும் முன் v1.20.22 என்பதை சரிபார்க்கவும்.",
+q5:"என் போன் புதியது, RAM அதிகம் — எந்த பதிப்பு?",a5:"புதிய மற்றும் அதிக RAM போன்களுக்கு v1.20.22 சிறந்தது. இது போனின் திறனுக்கேற்ப வேகத்தை சரிசெய்யும்.",
 supportEyebrow:"உதவ நாங்கள் இருக்கிறோம்",supportTitle:"அதிகாரப்பூர்வ உதவி சேனல்கள்",
 supportDesc:"வெளியீட்டு தகவல், செட்டப் உதவி, திட்ட கேள்விகள் மற்றும் அறிவிப்புகளுக்கு.",
 telegramDesc:"APK வெளியீடுகள் மற்றும் உதவி அறிவிப்புகள்.",join:"Telegram இல் சேருங்கள்",
