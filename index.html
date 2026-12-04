@@ -172,6 +172,68 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offse
 .version-card:nth-child(4) { animation-delay: 2.4s; }
 .version-card:nth-child(5) { animation-delay: 3.2s; }
 
+/* v1.20.21 - Cyan/Neon Blue Release */
+.latest-release-card-v12021 {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    border: 3px solid transparent !important;
+    border-radius: 22px !important;
+    background: linear-gradient(135deg, #001133 0%, #004488 30%, #00b4d8 70%, #90e0ef 100%) padding-box,
+                linear-gradient(115deg, #00f5ff, #0077ff, #00f5ff) border-box !important;
+    box-shadow: 0 0 25px rgba(0, 245, 255, 0.6), 0 0 45px rgba(0, 119, 255, 0.4), 0 12px 30px rgba(0,0,0,0.6) !important;
+    padding: 28px !important;
+    margin-bottom: 30px;
+}
+.latest-release-card-v12021 .latest-release-tag {
+    display: block;
+    width: 100%;
+    text-align: center;
+    white-space: normal;
+    background: linear-gradient(90deg, #00f5ff, #0077ff, #00f5ff) !important;
+    color: #0a001a !important;
+    border: 2px solid #fff;
+    border-radius: 999px;
+    padding: 11px 14px;
+    font-weight: 950;
+    letter-spacing: .4px;
+    font-size: 16px;
+    text-transform: uppercase;
+}
+.latest-release-card-v12021 h3 {
+    color: #fff !important;
+    font-size: clamp(24px, 3.2vw, 32px) !important;
+    text-shadow: 0 2px 12px rgba(0,0,0,.6);
+    margin: 15px 0 10px;
+}
+.latest-release-card-v12021 p {
+    color: #fff !important;
+    font-size: 16px !important;
+    line-height: 1.75 !important;
+    text-shadow: 0 1px 5px rgba(0,0,0,.4);
+    background: rgba(0, 0, 0, 0.3);
+    padding: 15px;
+    border-radius: 12px;
+    border-left: 4px solid #00f5ff;
+}
+.latest-release-card-v12021 .latest-release-btn {
+    width: 100% !important;
+    min-height: 60px;
+    margin-top: 15px !important;
+    border: 2px solid #fff !important;
+    border-radius: 14px !important;
+    background: linear-gradient(90deg, #00f5ff 0%, #0077ff 100%) !important;
+    color: #0a001a !important;
+    font-size: 18px !important;
+    font-weight: 950 !important;
+    box-shadow: 0 0 20px rgba(0,245,255,.5), 0 5px 16px rgba(0,0,0,.4);
+    transition: transform .18s ease, filter .18s ease;
+}
+.latest-release-card-v12021 .latest-release-btn:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.1) saturate(1.2);
+}
+
 /* v1.20.22 - Golden/Magenta Release */
 .latest-release-card-v12022 {
     position: relative;
@@ -364,7 +426,15 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offse
         </a>
       </div>
 
-      <!-- ★ NEW v1.20.22 TOP CARD -->
+      <!-- ★ NEW v1.20.21 TOP CARD -->
+      <div class="latest-release-card-v12021">
+        <span class="latest-release-tag" data-k="v21Tag">⭐ Top Pick • Try this first</span>
+        <h3 data-k="v21Title">Driver Ride Picker v1.20.21</h3>
+        <p data-k="v21Desc">This version has received good results from users. Try this first.</p>
+        <a class="latest-release-btn" href="https://github.com/kingocta472-cpu/driver-backend/releases/download/v1.20.21/app-release.apk" target="_blank" rel="noopener noreferrer" data-k="v21Btn">⬇ Download v1.20.21</a>
+      </div>
+
+      <!-- ★ NEW v1.20.22 CARD -->
       <div class="latest-release-card-v12022">
         <span class="latest-release-tag" data-k="v22Tag">📅 December 1, 2026</span>
         <h3 data-k="v22Title">Driver Ride Picker v1.20.22</h3>
@@ -781,6 +851,14 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offse
     </div>
 
     <div class="version-grid">
+      <!-- ★ NEW v1.20.21 BOTTOM CARD -->
+      <div class="latest-release-card-v12021" style="margin-bottom:0;">
+        <span class="latest-release-tag" data-k="v21Tag">⭐ Top Pick • Try this first</span>
+        <h3 data-k="v21Title">Driver Ride Picker v1.20.21</h3>
+        <p data-k="v21Desc">This version has received good results from users. Try this first.</p>
+        <a class="latest-release-btn" href="https://github.com/kingocta472-cpu/driver-backend/releases/download/v1.20.21/app-release.apk" target="_blank" rel="noopener noreferrer" data-k="v21Btn">⬇ Download v1.20.21</a>
+      </div>
+
       <div class="card version-card latest-release-card-v12022" style="margin-bottom:0;">
         <span class="latest-release-tag" data-k="v22Tag">📅 December 1, 2026</span>
         <h3 data-k="v22Title">Driver Ride Picker v1.20.22</h3>
@@ -844,6 +922,10 @@ nvEyebrow:"ಹೊಸ ಆವೃತ್ತಿ",nvTitle:"Driver Ride Picker ಆವ�
 vTestTitle:"ಹೊಸ / ಹೆಚ್ಚು RAM ಫೋನ್‌ಗಳು: ಮೊದಲು v1.20.22 ಪ್ರಯತ್ನಿಸಿ. ಹಳೆಯ / ಕಡಿಮೆ RAM ಫೋನ್‌ಗಳು: ಮೊದಲು v1.19.10 ಪ್ರಯತ್ನಿಸಿ. ಅಗತ್ಯವಿದ್ದರೆ ಇತರ ಆವೃತ್ತಿಗಳನ್ನು ಪರೀಕ್ಷಿಸಿ.",
 vSwitchWarning:"<b>⚠️ ಮುಖ್ಯ:</b> ನಿಮ್ಮ ಫೋನ್‌ನಲ್ಲಿ ಈಗಾಗಲೇ ಒಂದು ಆವೃತ್ತಿ ಇನ್‌ಸ್ಟಾಲ್ ಆಗಿದ್ದು, ಇನ್ನೊಂದನ್ನು ಪರೀಕ್ಷಿಸಲು ಬಯಸಿದರೆ — ಮೊದಲು ಫೋನ್‌ನಲ್ಲಿರುವ ಆವೃತ್ತಿಯನ್ನು ಅನ್‌ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ, ನಂತರ ಫೈಲ್ ಮ್ಯಾನೇಜರ್ → Downloads ನಲ್ಲಿರುವ APK ಫೈಲ್ ಅನ್ನು ಡಿಲೀಟ್ ಮಾಡಿ. ಅದರ ನಂತರವೇ ಹೊಸ ಆವೃತ್ತಿಯನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ.",
 vDetailedGuide:"<b>📌 ಯಾವ ಆವೃತ್ತಿಯನ್ನು ಮೊದಲು ಪ್ರಯತ್ನಿಸಬೇಕು?</b><br>ಹೊಸ / ಹೆಚ್ಚು RAM ಫೋನ್‌ಗಳಲ್ಲಿ ಮೊದಲು <b>v1.20.22</b> ಪ್ರಯತ್ನಿಸಿ — ಇದು ಹೊಸ ಅಪ್ಡೇಟ್ ಆಗಿದ್ದು, ನಿಮ್ಮ ಫೋನ್‌ನ ಸಾಮರ್ಥ್ಯಕ್ಕೆ ಅನುಗುಣವಾಗಿ ವೇಗವನ್ನು ಸರಿಹೊಂದಿಸುತ್ತದೆ. ಹಳೆಯ / ಕಡಿಮೆ RAM ಫೋನ್‌ಗಳಲ್ಲಿ ಮೊದಲು v1.19.10 ಪ್ರಯತ್ನಿಸಿ. ಸರಿಯಾಗಿ ಕೆಲಸ ಮಾಡದಿದ್ದರೆ v1.19.20, v1.19.6, v1.19.8 ಮತ್ತು v1.18.0 ಅನ್ನು ಒಂದೊಂದಾಗಿ ಪರೀಕ್ಷಿಸಿ. ಫಲಿತಾಂಶಗಳು ಫೋನ್ ಮಾದರಿಯನ್ನು ಅವಲಂಬಿಸಿರುತ್ತವೆ; ಎಲ್ಲ ಫೋನ್‌ಗಳಿಗೂ ಗ್ಯಾರಂಟಿ ಇಲ್ಲ.<br><br><b>⚠️ ಆವೃತ್ತಿ ಬದಲಾಯಿಸುವುದು ಹೇಗೆ:</b><br>ಒಂದು ಆವೃತ್ತಿ ಇದ್ದು ಇನ್ನೊಂದನ್ನು ಪ್ರಯತ್ನಿಸಲು ಬಯಸಿದರೆ — ಮೊದಲು ಇರುವದನ್ನು ಅನ್‌ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ, ನಂತರ ಫೈಲ್ ಮ್ಯಾನೇಜರ್ → Downloads ನಲ್ಲಿ ಅದೇ APK ಫೈಲ್ ಅನ್ನು ಡಿಲೀಟ್ ಮಾಡಿ. ಅದರ ನಂತರವೇ ಮುಂದಿನ ಆವೃತ್ತಿಯನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ.<br><br><b>🔒 Google Play Protect:</b> Google Play Protect ಅನ್ನು ಆಫ್ ಮಾಡಬೇಡಿ — Pause ಮಾಡಿ. ಸೆಟಪ್ ಮುಗಿದ ನಂತರ ಅದನ್ನು ಮತ್ತೆ ON ಮಾಡಿ.",
+v21Tag:"⭐ ಟಾಪ್ ಪಿಕ್ • ಮೊದಲು ಇದನ್ನು ಪ್ರಯತ್ನಿಸಿ",
+v21Title:"Driver Ride Picker v1.20.21",
+v21Desc:"ಈ ಆವೃತ್ತಿಯು ಬಳಕೆದಾರರಿಂದ ಉತ್ತಮ ಫಲಿತಾಂಶವನ್ನು ಪಡೆದುಕೊಂಡಿದೆ. ಮೊದಲು ಇದನ್ನು ಪ್ರಯತ್ನಿಸಿ.",
+v21Btn:"⬇ v1.20.21 ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ",
 v22Tag:"📅 ಡಿಸೆಂಬರ್ 1, 2026",
 v22Title:"Driver Ride Picker v1.20.22",
 v22Desc:"ಇದು ನಿಮ್ಮ ಫೋನ್‌ನ ಸಾಮರ್ಥ್ಯಕ್ಕೆ ಅನುಗುಣವಾಗಿ 2ms ನಿಂದ 50ms ವರೆಗೆ ತಾನಾಗಿಯೇ ಹೊಂದಿಕೊಳ್ಳುತ್ತದೆ. ಈ ಪ್ರಕ್ರಿಯೆಯ ಸಮಯದಲ್ಲಿ ಆರಂಭದಲ್ಲಿ 3 ರಿಂದ 5 ರೈಡ್‌ಗಳು ತಪ್ಪಿಹೋಗಬಹುದು. ನಿಮ್ಮ ಫೋನ್‌ನ ಸಾಮರ್ಥ್ಯದ ವೇಗವನ್ನು ಸರಿಯಾಗಿ ಅರ್ಥಮಾಡಿಕೊಂಡ ನಂತರ, ರೈಡ್ ತಪ್ಪಿಹೋಗುವ ಸಾಧ್ಯತೆಗಳು ಬಹಳ ಕಡಿಮೆಯಾಗುತ್ತವೆ. ಜನಸಂದಣಿ ಕಡಿಮೆ ಇರುವಲ್ಲಿ ನೀವು ಸ್ಟ್ರಾಟಜಿ 1 ಬಳಸಬಹುದು. ಅತ್ಯುತ್ತಮವಾದುದು ಸ್ಟ್ರಾಟಜಿ 2, ಅದನ್ನು ಬಳಸಿ. ಹೆಚ್ಚು ಜನಸಂದಣಿ ಇರುವ ಸ್ಥಳದಲ್ಲಿ ಸ್ಟ್ರಾಟಜಿ 3 ಬಳಸಿ.",
@@ -946,6 +1028,10 @@ nvEyebrow:"NEW VERSION",nvTitle:"Driver Ride Picker Versions",
 vTestTitle:"New / high-RAM phones: try v1.20.22 first. Old / low-RAM phones: try v1.19.10 first. If needed, test the other versions below.",
 vSwitchWarning:"<b>⚠️ Important:</b> If you already have one version installed and want to test another, first uninstall the current version from your phone, then open File Manager → Downloads and delete the downloaded APK file. Only after that, download the new version.",
 vDetailedGuide:"<b>📌 Which version should you try first?</b><br>On new / high-RAM phones, try <b>v1.20.22</b> first — this is a new update that adjusts speed according to your phone's capacity. On old / low-RAM phones, try v1.19.10 first. If it does not work well, test v1.19.20, v1.19.6, v1.19.8 and v1.18.0 one by one. Results depend on the phone model; there is no guarantee for every phone.<br><br><b>⚠️ How to switch versions:</b><br>If one version is installed and you want to try another — uninstall the current one first, then delete the same APK file in File Manager → Downloads. Only after that, download the next version.<br><br><b>🔒 Google Play Protect:</b> Do not turn Play Protect off — use Pause. After setup is complete, turn it back ON.",
+v21Tag:"⭐ Top Pick • Try this first",
+v21Title:"Driver Ride Picker v1.20.21",
+v21Desc:"This version has received good results from users. Try this first.",
+v21Btn:"⬇ Download v1.20.21",
 v22Tag:"📅 December 1, 2026",
 v22Title:"Driver Ride Picker v1.20.22",
 v22Desc:"This auto-adjusts from 2ms to 50ms based on your phone's capacity. During this process, initially 3 to 5 rides might be missed. Once the correct speed for your phone's capacity is detected, the chances of missing rides will become very low. Where there is less crowd, you can use Strategy 1. The best is Strategy 2, use it. Where there is heavy crowd, use Strategy 3.",
@@ -1048,6 +1134,10 @@ nvEyebrow:"नया वर्ज़न",nvTitle:"Driver Ride Picker वर्�
 vTestTitle:"नए / ज़्यादा RAM वाले फोन: पहले v1.20.22 आज़माएं। पुराने / कम RAM फोन: पहले v1.19.10 आज़माएं। ज़रूरत हो तो अन्य वर्ज़न भी टेस्ट करें।",
 vSwitchWarning:"<b>⚠️ ज़रूरी:</b> अगर आपके फोन में पहले से एक वर्ज़न इंस्टॉल है और आप दूसरा टेस्ट करना चाहते हैं — पहले मौजूदा वर्ज़न अनइंस्टॉल करें, फिर File Manager → Downloads में जाकर APK फाइल डिलीट करें। उसके बाद ही नया वर्ज़न डाउनलोड करें।",
 vDetailedGuide:"<b>📌 पहले कौन-सा वर्ज़न आज़माएं?</b><br>नए / ज़्यादा RAM वाले फोन पर पहले <b>v1.20.22</b> आज़माएं — यह नया अपडेट है जो आपके फोन की क्षमता के अनुसार स्पीड सेट करता है। पुराने / कम RAM फोन पर पहले v1.19.10 आज़माएं। ठीक से काम न करे तो v1.19.20, v1.19.6, v1.19.8 और v1.18.0 एक-एक करके टेस्ट करें। नतीजे फोन मॉडल पर निर्भर हैं; हर फोन के लिए गारंटी नहीं है।<br><br><b>⚠️ वर्ज़न कैसे बदलें:</b><br>एक वर्ज़न इंस्टॉल है और दूसरा आज़माना है — पहले मौजूदा अनइंस्टॉल करें, फिर File Manager → Downloads में वही APK फाइल डिलीट करें। उसके बाद ही अगला वर्ज़न डाउनलोड करें।<br><br><b>🔒 Google Play Protect:</b> Play Protect को बंद न करें — Pause करें। सेटअप पूरा होने के बाद इसे फिर ON कर दें।",
+v21Tag:"⭐ टॉप पिक • सबसे पहले इसे ट्राई करें",
+v21Title:"Driver Ride Picker v1.20.21",
+v21Desc:"इस वर्ज़न को यूज़र्स से अच्छा रिजल्ट मिला है। सबसे पहले इसे ट्राई करें।",
+v21Btn:"⬇ v1.20.21 डाउनलोड करें",
 v22Tag:"📅 1 दिसंबर 2026",
 v22Title:"Driver Ride Picker v1.20.22",
 v22Desc:"यह आपके फोन की क्षमता के अनुसार 2ms से 50ms तक खुद ऑटो-एडजस्ट होता है। इस प्रक्रिया के दौरान शुरू में 3 से 5 राइड तक मिस हो सकते हैं। आपके फोन की क्षमता का स्पीड सही पकड़ लिया, उसके बाद राइड मिस होने के चांसेस बहुत कम हो जाएंगे। भीड़ कम हो वहां स्ट्रैटेजी 1 यूज कर सकते हो। सबसे बेहतर स्ट्रैटेजी 2, यूज करो। ज्यादा भीड़ की जगह स्ट्रैटेजी 3, यूज करो।",
@@ -1150,6 +1240,10 @@ nvEyebrow:"కొత్త వెర్షన్",nvTitle:"Driver Ride Picker �
 vTestTitle:"కొత్త / ఎక్కువ RAM ఫోన్లు: మొదట v1.20.22 ప్రయత్నించండి. పాత / తక్కువ RAM ఫోన్లు: మొదట v1.19.10 ప్రయత్నించండి. అవసరమైతే ఇతర వెర్షన్లను పరీక్షించండి.",
 vSwitchWarning:"<b>⚠️ ముఖ్యం:</b> మీ ఫోన్‌లో ఇప్పటికే ఒక వెర్షన్ ఇన్‌స్టాల్ ఉండి, మరొకటి పరీక్షించాలంటే — మొదట ఉన్న వెర్షన్‌ను అన్‌ఇన్‌స్టాల్ చేయండి, తర్వాత File Manager → Downloads లో ఆ APK ఫైల్‌ను డిలీట్ చేయండి. ఆ తర్వాతే కొత్త వెర్షన్ డౌన్‌లోడ్ చేయండి.",
 vDetailedGuide:"<b>📌 మొదట ఏ వెర్షన్ ప్రయత్నించాలి?</b><br>కొత్త / ఎక్కువ RAM ఫోన్లలో మొదట <b>v1.20.22</b> ప్రయత్నించండి — ఇది కొత్త అప్‌డేట్, ఇది మీ ఫోన్ సామర్థ్యానికి అనుగుణంగా వేగాన్ని సర్దుబాటు చేస్తుంది. పాత / తక్కువ RAM ఫోన్లలో మొదట v1.19.10 ప్రయత్నించండి. సరిగ్గా పనిచేయకపోతే v1.19.20, v1.19.6, v1.19.8 మరియు v1.18.0 ఒక్కొక్కటిగా పరీక్షించండి. ఫలితాలు ఫోన్ మోడల్‌పై ఆధారపడి ఉంటాయి; అన్ని ఫోన్లకూ హామీ లేదు.<br><br><b>⚠️ వెర్షన్ ఎలా మార్చాలి:</b><br>ఒక వెర్షన్ ఉండి మరొకటి ప్రయత్నించాలంటే — మొదట ఉన్నదాన్ని అన్‌ఇన్‌స్టాల్ చేయండి, తర్వాత File Manager → Downloads లో అదే APK ఫైల్ డిలీట్ చేయండి. ఆ తర్వాతే తదుపరి వెర్షన్ డౌన్‌లోడ్ చేయండి.<br><br><b>🔒 Google Play Protect:</b> Play Protect ను ఆఫ్ చేయవద్దు — Pause చేయండి. సెటప్ పూర్తయిన తర్వాత తిరిగి ON చేయండి.",
+v21Tag:"⭐ టాప్ పిక్ • మొదట దీన్ని ప్రయత్నించండి",
+v21Title:"Driver Ride Picker v1.20.21",
+v21Desc:"ఈ వెర్షన్ యూజర్ల నుండి మంచి ఫలితాన్ని పొందింది. మొదట దీన్ని ప్రయత్నించండి.",
+v21Btn:"⬇ v1.20.21 డౌన్‌లోడ్ చేయండి",
 v22Tag:"📅 డిసెంబర్ 1, 2026",
 v22Title:"Driver Ride Picker v1.20.22",
 v22Desc:"ఇది మీ ఫోన్ సామర్థ్యాన్ని బట్టి 2ms నుండి 50ms వరకు దానంతట అదే సర్దుబాటు అవుతుంది. ఈ ప్రక్రియలో మొదట్లో 3 నుండి 5 రైడ్‌ల వరకు మిస్ అయ్యే అవకాశం ఉంది. మీ ఫోన్ సామర్థ్యానికి సరైన వేగం అర్థమైన తర్వాత, రైడ్ మిస్ అయ్యే అవకాశాలు చాలా తగ్గిపోతాయి. రద్దీ తక్కువగా ఉన్న చోట స్ట్రాటజీ 1 వాడవచ్చు. బెస్ట్ స్ట్రాటజీ 2, వాడండి. ఎక్కువ రద్దీ ఉన్న చోట స్ట్రాటజీ 3 వాడండి.",
@@ -1252,6 +1346,10 @@ nvEyebrow:"புதிய பதிப்பு",nvTitle:"Driver Ride Picker �
 vTestTitle:"புதிய / அதிக RAM போன்கள்: முதலில் v1.20.22 முயற்சிக்கவும். பழைய / குறைந்த RAM போன்கள்: முதலில் v1.19.10 முயற்சிக்கவும். தேவைப்பட்டால் மற்ற பதிப்புகளையும் சோதிக்கவும்.",
 vSwitchWarning:"<b>⚠️ முக்கியம்:</b> உங்கள் போனில் ஏற்கனவே ஒரு பதிப்பு நிறுவப்பட்டு, இன்னொன்றை சோதிக்க விரும்பினால் — முதலில் தற்போதைய பதிப்பை அன்-இன்ஸ்டால் செய்யுங்கள், பிறகு File Manager → Downloads இல் உள்ள APK கோப்பை நீக்குங்கள். அதன் பிறகே புதிய பதிப்பை பதிவிறக்குங்கள்.",
 vDetailedGuide:"<b>📌 முதலில் எந்த பதிப்பை முயற்சிக்க வேண்டும்?</b><br>புதிய / அதிக RAM போன்களில் முதலில் <b>v1.20.22</b> முயற்சிக்கவும் — இது புதிய அப்டேட், இது உங்கள் ஃபோனின் திறனுக்கேற்ப வேகத்தை சரிசெய்யும். பழைய / குறைந்த RAM போன்களில் முதலில் v1.19.10 முயற்சிக்கவும். சரியாக வேலை செய்யவில்லை என்றால் v1.19.20, v1.19.6, v1.19.8 மற்றும் v1.18.0 ஒவ்வொன்றாக சோதிக்கவும். முடிவுகள் போன் மாடலைப் பொறுத்தது; எல்லா போன்களுக்கும் உத்தரவாதம் இல்லை.<br><br><b>⚠️ பதிப்பை மாற்றுவது எப்படி:</b><br>ஒரு பதிப்பு இருந்து இன்னொன்றை முயற்சிக்க வேண்டுமெனில் — முதலில் இருப்பதை அன்-இன்ஸ்டால் செய்யுங்கள், பிறகு File Manager → Downloads இல் அதே APK கோப்பை நீக்குங்கள். அதன் பிறகே அடுத்த பதிப்பை பதிவிறக்குங்கள்.<br><br><b>🔒 Google Play Protect:</b> Play Protect ஐ ஆஃப் செய்ய வேண்டாம் — Pause செய்யுங்கள். செட்டப் முடிந்ததும் மீண்டும் ON செய்யுங்கள்.",
+v21Tag:"⭐ சிறந்த தேர்வு • முதலில் இதை முயற்சிக்கவும்",
+v21Title:"Driver Ride Picker v1.20.21",
+v21Desc:"இந்த பதிப்பு பயனர்களிடமிருந்து நல்ல முடிவைப் பெற்றுள்ளது. முதலில் இதை முயற்சிக்கவும்.",
+v21Btn:"⬇ v1.20.21 பதிவிறக்கவும்",
 v22Tag:"📅 டிசம்பர் 1, 2026",
 v22Title:"Driver Ride Picker v1.20.22",
 v22Desc:"இது உங்கள் ஃபோனின் திறனுக்கேற்ப 2ms முதல் 50ms வரை தானாகவே மாறும். இந்தச் செயல்பாட்டின் போது ஆரம்பத்தில் 3 முதல் 5 ரைடுகள் வரை தவறவிடப்படலாம். உங்கள் ஃபோனின் திறனுக்கான வேகம் சரியாகப் புரிந்த பிறகு, ரைடுகள் தவறவிடும் வாய்ப்புகள் மிகக் குறைவாகிவிடும். கூட்டம் குறைவாக உள்ள இடத்தில் ஸ்ட்ராடஜி 1 பயன்படுத்தலாம். சிறந்தது ஸ்ட்ராடஜி 2, அதைப் பயன்படுத்துங்கள். அதிக கூட்டம் உள்ள இடத்தில் ஸ்ட்ராடஜி 3 பயன்படுத்துங்கள்.",
